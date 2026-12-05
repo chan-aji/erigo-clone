@@ -1,0 +1,162 @@
+﻿ShowBuyerConsent(e,t){var[l,o]=portableWalletsFindBuyerConsent(t);portableWalletsSetPolicyCallback(e,t),l&&o&&(l.classList.remove("hidden"),l.removeAttribute("aria-hidden"),t||o.addEventListener("click",e))}window.Shopify?.PaymentButton&&(window.Shopify.PaymentButton.hideBuyerConsent=portableWalletsHideBuyerConsent,window.Shopify.PaymentButton.showBuyerConsent=portableWalletsShowBuyerConsent);
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.cart.bootstrap">document.addEventListener("DOMContentLoaded",(function(){function t(){return document.querySelector("shopify-accelerated-checkout-cart, shopify-accelerated-checkout")}if(t())Shopify.PaymentButton.init();else{new MutationObserver((function(e,n){t()&&(Shopify.PaymentButton.init(),n.disconnect())})).observe(document.body,{childList:!0,subtree:!0})}}));
+</script>
+<script id="sections-script" data-sections="header" defer="defer" src="//erigostore.co.id/cdn/shop/t/25/compiled_assets/scripts.js?v=184325197989695213571759386426"></script>
+<script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+
+
+    <style data-shopify>
+      @font-face {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//erigostore.co.id/cdn/fonts/inter/inter_n4.b2a3f24c19b4de56e8871f609e73ca7f6d2e2bb9.woff2") format("woff2"),
+       url("//erigostore.co.id/cdn/fonts/inter/inter_n4.af8052d517e0c9ffac7b814872cecc27ae1fa132.woff") format("woff");
+}
+
+      @font-face {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("//erigostore.co.id/cdn/fonts/inter/inter_n7.02711e6b374660cfc7915d1afc1c204e633421e4.woff2") format("woff2"),
+       url("//erigostore.co.id/cdn/fonts/inter/inter_n7.6dab87426f6b8813070abd79972ceaf2f8d3b012.woff") format("woff");
+}
+
+      @font-face {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("//erigostore.co.id/cdn/fonts/inter/inter_i4.feae1981dda792ab80d117249d9c7e0f1017e5b3.woff2") format("woff2"),
+       url("//erigostore.co.id/cdn/fonts/inter/inter_i4.62773b7113d5e5f02c71486623cf828884c85c6e.woff") format("woff");
+}
+
+      @font-face {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url("//erigostore.co.id/cdn/fonts/inter/inter_i7.b377bcd4cc0f160622a22d638ae7e2cd9b86ea4c.woff2") format("woff2"),
+       url("//erigostore.co.id/cdn/fonts/inter/inter_i7.7c69a6a34e3bb44fcf6f975857e13b9a9b25beb4.woff") format("woff");
+}
+
+      @font-face {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("//erigostore.co.id/cdn/fonts/inter/inter_n7.02711e6b374660cfc7915d1afc1c204e633421e4.woff2") format("woff2"),
+       url("//erigostore.co.id/cdn/fonts/inter/inter_n7.6dab87426f6b8813070abd79972ceaf2f8d3b012.woff") format("woff");
+}
+
+
+      
+        :root,
+        .color-scheme-1 {
+          --color-background: 255,255,255;
+        
+          --gradient-background: #ffffff;
+        
+
+        
+
+        --color-foreground: 21,31,109;
+        --color-background-contrast: 191,191,191;
+        --color-shadow: 21,31,109;
+        --color-button: 21,31,109;
+        --color-button-text: 255,255,255;
+        --color-secondary-button: 255,255,255;
+        --color-secondary-button-text: 21,31,109;
+        --color-link: 21,31,109;
+        --color-badge-foreground: 21,31,109;
+        --color-badge-background: 255,255,255;
+        --color-badge-border: 21,31,109;
+        --payment-terms-background-color: rgb(255 255 255);
+      }
+      
+        
+        .color-scheme-2 {
+          --color-background: 237,237,237;
+        
+          --gradient-background: #ededed;
+        
+
+        
+
+        --color-foreground: 21,31,109;
+        --color-background-contrast: 173,173,173;
+        --color-shadow: 18,18,18;
+        --color-button: 21,31,109;
+        --color-button-text: 255,255,255;
+        --color-secondary-button: 237,237,237;
+        --color-secondary-button-text: 21,31,109;
+        --color-link: 21,31,109;
+        --color-badge-foreground: 21,31,109;
+        --color-badge-background: 237,237,237;
+        --color-badge-border: 21,31,109;
+        --payment-terms-background-color: rgb(237 237 237);
+      }
+      
+        
+        .color-scheme-3 {
+          --color-background: 255,27,45;
+        
+          --gradient-background: #ff1b2d;
+        
+
+        
+
+        --color-foreground: 255,255,255;
+        --color-background-contrast: 155,0,12;
+        --color-shadow: 18,18,18;
+        --color-button: 255,255,255;
+        --color-button-text: 0,0,0;
+        --color-secondary-button: 255,27,45;
+        --color-secondary-button-text: 255,255,255;
+        --color-link: 255,255,255;
+        --color-badge-foreground: 255,255,255;
+        --color-badge-background: 255,27,45;
+        --color-badge-border: 255,255,255;
+        --payment-terms-background-color: rgb(255 27 45);
+      }
+      
+        
+        .color-scheme-4 {
+          --color-background: 0,0,0;
+        
+          --gradient-background: #000000;
+        
+
+        
+
+        --color-foreground: 255,255,255;
+        --color-background-contrast: 128,128,128;
+        --color-shadow: 18,18,18;
+        --color-button: 255,187,0;
+        --color-button-text: 18,18,18;
+        --color-secondary-button: 0,0,0;
+        --color-secondary-button-text: 255,255,255;
+        --color-link: 255,255,255;
+        --color-badge-foreground: 255,255,255;
+        --color-badge-background: 0,0,0;
+        --color-badge-border: 255,255,255;
+        --payment-terms-background-color: rgb(0 0 0);
+      }
+      
+        
+        .color-scheme-5 {
+          --color-background: 51,79,180;
+        
+          --gradient-background: #334fb4;
+        
+
+        
+
+        --color-foreground: 255,255,255;
+        --color-background-contrast: 23,35,81;
+        --color-shadow: 18,18,18;
+        --color-button: 255,255,255;
+        --co

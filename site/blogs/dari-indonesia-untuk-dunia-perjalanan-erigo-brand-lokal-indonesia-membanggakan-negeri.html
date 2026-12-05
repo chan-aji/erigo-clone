@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dari Indonesia untuk Dunia: Perjalanan Erigo, Brand Lokal Indonesia Membanggakan Negeri – ERIGO</title>
+<meta name="description" content="Erigo merupakan clothing line yang sudah ada sejak tahun 2013. Pada mulanya, brand lokal Indonesia ini dikenal dengan nama Selected and CO. Akan tetapi, akhirnya…">
+<link rel="preload" href="../assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/koulen-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/collection.css">
+<link rel="stylesheet" href="../assets/blog.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+      <svg viewBox="0 0 18 16" fill="none" aria-hidden="true"><path d="M1 .5a.5.5 0 100 1h15.71a.5.5 0 000-1H1zM.5 8a.5.5 0 01.5-.5h15.71a.5.5 0 010 1H1A.5.5 0 01.5 8zm0 7a.5.5 0 01.5-.5h15.71a.5.5 0 010 1H1a.5.5 0 01-.5-.5z" fill="currentColor"/></svg>
+    </button>
+
+    <a class="brand" href="../index.html" aria-label="ERIGO">
+      <img src="../assets/img/Erigo_Black.png" alt="ERIGO" width="90" height="15">
+    </a>
+
+    <nav class="desktop-nav" aria-label="Menu utama">
+      <div class="nav-item" data-menu="koleksi">
+        <button class="nav-link" type="button" aria-expanded="false" aria-controls="mega-koleksi">
+          Koleksi Baru
+          <svg class="caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="nav-item" data-menu="produk">
+        <button class="nav-link is-active" type="button" aria-expanded="false" aria-controls="mega-produk">
+          Produk
+          <svg class="caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <a class="nav-link" href="../blogs/index.html">Blogs</a>
+      <a class="nav-link" href="../pages/our-store.html">Lokasi Toko</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="header-action search-toggle" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M16.4697 16.4697C16.7626 16.1768 17.2374 16.1768 17.5303 16.4697L21.5303 20.4697C21.8232 20.7626 21.8232 21.2374 21.5303 21.5303C21.2374 21.8232 20.7626 21.8232 20.4697 21.5303L16.4697 17.5303C16.1768 17.2374 16.1768 16.7626 16.4697 16.4697Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M11 3.75C6.99594 3.75 3.75 6.99594 3.75 11C3.75 15.0041 6.99594 18.25 11 18.25C13.0057 18.25 14.82 17.4365 16.1333 16.1197C17.4421 14.8074 18.25 12.9988 18.25 11C18.25 6.99594 15.0041 3.75 11 3.75ZM2.25 11C2.25 6.16751 6.16751 2.25 11 2.25C15.8325 2.25 19.75 6.16751 19.75 11C19.75 13.4118 18.7732 15.597 17.1954 17.179C15.6121 18.7664 13.4202 19.75 11 19.75C6.16751 19.75 2.25 15.8325 2.25 11Z" fill="currentColor"/></svg>
+        <span class="search-label">Search</span>
+      </button>
+      <button class="icon-btn cart-toggle" id="cartToggle" aria-label="Cart">
+        <span class="cart-count" id="cartCount" hidden>0</span>
+        <svg viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M18.75 21C19.5784 21 20.25 20.3284 20.25 19.5C20.25 18.6716 19.5784 18 18.75 18C17.9216 18 17.25 18.6716 17.25 19.5C17.25 20.3284 17.9216 21 18.75 21Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M18.75 18.75C18.3358 18.75 18 19.0858 18 19.5C18 19.9142 18.3358 20.25 18.75 20.25C19.1642 20.25 19.5 19.9142 19.5 19.5C19.5 19.0858 19.1642 18.75 18.75 18.75ZM16.5 19.5C16.5 18.2574 17.5074 17.25 18.75 17.25C19.9926 17.25 21 18.2574 21 19.5C21 20.7426 19.9926 21.75 18.75 21.75C17.5074 21.75 16.5 20.7426 16.5 19.5Z" fill="currentColor"/><path d="M8.75 21C9.57843 21 10.25 20.3284 10.25 19.5C10.25 18.6716 9.57843 18 8.75 18C7.92157 18 7.25 18.6716 7.25 19.5C7.25 20.3284 7.92157 21 8.75 21Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M8.75 18.75C8.33579 18.75 8 19.0858 8 19.5C8 19.9142 8.33579 20.25 8.75 20.25C9.16421 20.25 9.5 19.9142 9.5 19.5C9.5 19.0858 9.16421 18.75 8.75 18.75ZM6.5 19.5C6.5 18.2574 7.50736 17.25 8.75 17.25C9.99264 17.25 11 18.2574 11 19.5C11 20.7426 9.99264 21.75 8.75 21.75C7.50736 21.75 6.5 20.7426 6.5 19.5Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M0.5 1C0.5 0.585786 0.835786 0.25 1.25 0.25C3.21839 0.25 4.30306 1.34155 4.76124 2.25H21.25C21.4724 2.25 21.6833 2.3487 21.8258 2.51944C21.9683 2.69018 22.0277 2.91536 21.9879 3.13416L19.9879 14.1342C19.9231 14.4908 19.6125 14.75 19.25 14.75H6.25C5.88754 14.75 5.57694 14.4908 5.5121 14.1342L3.51716 3.16199C3.40331 2.74877 2.81536 1.75 1.25 1.75C0.835786 1.75 0.5 1.41421 0.5 1Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M2.89869 15.1411C2.64118 15.3359 2.5 15.6065 2.5 16C2.5 16.3935 2.64118 16.6641 2.89869 16.8589C3.18322 17.0741 3.68492 17.25 4.48077 17.25H18.75C19.1642 17.25 19.5 17.5858 19.5 18C19.5 18.4142 19.1642 18.75 18.75 18.75H4.48077C3.49231 18.75 2.62863 18.5353 1.99385 18.0552C1.33205 17.5547 1 16.8253 1 16C1 15.1747 1.33205 14.4453 1.99385 13.9448C2.62863 13.4647 3.49231 13.25 4.48077 13.25H19.25C19.6642 13.25 20 13.5858 20 14C20 14.4142 19.6642 14.75 19.25 14.75H4.48077C3.68492 14.75 3.18322 14.9259 2.89869 15.1411Z" fill="currentColor"/></svg>
+      </button>
+      <a class="icon-btn account-link" href="#" aria-label="Log in">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 12.75C8.54822 12.75 5.75 15.5482 5.75 19V20C5.75 20.4142 5.41421 20.75 5 20.75C4.58579 20.75 4.25 20.4142 4.25 20V19C4.25 14.7198 7.71979 11.25 12 11.25C16.2802 11.25 19.75 14.7198 19.75 19V20C19.75 20.4142 19.4142 20.75 19 20.75C18.5858 20.75 18.25 20.4142 18.25 20V19C18.25 15.5482 15.4518 12.75 12 12.75Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M12 4.75C10.2051 4.75 8.75 6.20507 8.75 8C8.75 9.79493 10.2051 11.25 12 11.25C13.7949 11.25 15.25 9.79493 15.25 8C15.25 6.20507 13.7949 4.75 12 4.75ZM7.25 8C7.25 5.37665 9.37665 3.25 12 3.25C14.6234 3.25 16.75 5.37665 16.75 8C16.75 10.6234 14.6234 12.75 12 12.75C9.37665 12.75 7.25 10.6234 7.25 8Z" fill="currentColor"/></svg>
+      </a>
+      <button class="icon-btn gift-btn" id="giftBtn" aria-label="Reward">
+        <svg viewBox="0 0 22 22" fill="none" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M3.25 10.25C3.66421 10.25 4 10.5858 4 11V20.25H18.5V11C18.5 10.5858 18.8358 10.25 19.25 10.25C19.6642 10.25 20 10.5858 20 11V20.4C20 21.1456 19.3956 21.75 18.65 21.75H3.85C3.10442 21.75 2.5 21.1456 2.5 20.4V11C2.5 10.5858 2.83579 10.25 3.25 10.25Z" fill="#FF8C04"/><path fill-rule="evenodd" clip-rule="evenodd" d="M0.5 6.6C0.5 5.85442 1.10442 5.25 1.85 5.25H20.65C21.3956 5.25 22 5.85441 22 6.6V10.4C22 11.1456 21.3956 11.75 20.65 11.75H1.85C1.10442 11.75 0.5 11.1456 0.5 10.4V6.6ZM2 6.75V10.25H20.5V6.75H2Z" fill="#FF8C04"/><path fill-rule="evenodd" clip-rule="evenodd" d="M11.25 5.25C11.6642 5.25 12 5.58579 12 6V21C12 21.4142 11.6642 21.75 11.25 21.75C10.8358 21.75 10.5 21.4142 10.5 21V6C10.5 5.58579 10.8358 5.25 11.25 5.25Z" fill="#FF8C04"/><path fill-rule="evenodd" clip-rule="evenodd" d="M6.75 1.75C6.28587 1.75 5.84075 1.93437 5.51256 2.26256C5.18437 2.59075 5 3.03587 5 3.5C5 3.96413 5.18437 4.40925 5.51256 4.73744C5.84075 5.06563 6.28587 5.25 6.75 5.25H10.26C10.1216 4.84303 9.92387 4.34967 9.65534 3.86144C9.01174 2.69126 8.08293 1.75 6.75 1.75ZM11.25 6C11.9854 5.85291 11.9854 5.85265 11.9853 5.85237L11.9849 5.85005L11.9839 5.84537L11.9808 5.83061C11.9782 5.81842 11.9746 5.80158 11.9699 5.78038C11.9604 6.73799 11.9465 6.67812 11.9278 6.60325C11.8904 6.45368 11.8336 6.24335 11.7541 5.99233C11.5959 5.49299 11.344 4.81926 10.9697 4.13856C10.2383 2.80874 8.91707 1.25 6.75 1.25C5.88805 1.25 5.0614 1.59241 4.4519 2.2019C3.84241 2.8114 3.5 3.63805 3.5 4.5C3.5 5.36195 3.84241 6.1886 4.4519 6.7981C5.0614 7.40759 5.88805 7.75 6.75 7.75H11.25C11.4747 7.75 11.6876 7.64926 11.83 7.47549C11.9725 7.30173 12.0295 7.07324 11.9854 6.85291L11.25 7Z" fill="#FF8C04"/><path fill-rule="evenodd" clip-rule="evenodd" d="M12.2803 4.13856C13.0117 2.80874 14.3329 1.25 16.5 1.25C17.362 1.25 18.1886 1.59241 18.7981 2.2019C19.4076 2.8114 19.75 3.63805 19.75 4.5C19.75 5.36195 19.4076 6.1886 18.7981 6.7981C18.1886 7.40759 17.362 7.75 16.5 7.75H12C11.7753 7.75 11.5625 7.64926 11.42 7.47549C11.2775 7.30173 11.2205 7.07324 11.2646 6.85291L12 7C11.2646 6.85291 11.2646 6.85265 11.2647 6.85237L11.2648 6.85171L11.2651 6.85005L11.2661 6.84537L11.2692 6.83061C11.2718 6.81842 11.2754 6.80158 11.2801 6.78038C11.2896 6.73799 11.3035 6.67812 11.3222 6.60325C11.3596 6.45368 11.4164 6.24335 11.4959 5.99233C11.6541 5.49299 11.906 4.81926 12.2803 4.13856ZM12.99 6.25H16.5C16.9641 6.25 17.4093 6.06563 17.7374 5.73744C18.0656 5.40925 18.25 4.96413 18.25 4.5C18.25 4.03587 18.0656 3.59075 17.7374 3.26256C17.4093 2.93437 16.9641 2.75 16.5 2.75C15.1671 2.75 14.2383 3.69126 13.5947 4.86144C13.3261 5.34967 13.1284 5.84303 12.99 6.25Z" fill="#FF8C04"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mega-wrap" id="megaWrap">
+    <section class="mega-panel" data-panel="koleksi" id="mega-koleksi" aria-label="Koleksi Baru">
+      <div class="mega-inner koleksi">
+        <ul class="mega-single">
+          <li><a href="#">MLBB M6 World Championship</a></li>
+          <li><a href="#">MOVEASE</a></li>
+          <li><a href="#">MPL id</a></li>
+          <li><a href="#">MS Glow</a></li>
+          <li><a href="#">JKT48</a></li>
+        </ul>
+        <div class="mega-gallery">
+          <a class="g-wide g-tall" href="#"><img src="../assets/img/BKT_-_JKT48_26cf46b2-43b2-4faa-b9f0-1b6e1bb9a415.jpg" alt="Erigo x JKT48" loading="lazy"></a>
+          <a class="g-narrow g-tall" href="#"><img src="../assets/img/BKT_-_MS_Glow.jpg" alt="Erigo x MS Glow" loading="lazy"></a>
+          <a class="g-narrow g-short" href="#"><img src="../assets/img/BKT_-_MPL_ddce5aff-6836-4afc-8684-9998292931cb.jpg" alt="Erigo x MPL" loading="lazy"></a>
+          <a class="g-wide g-short" href="#"><img src="../assets/img/BKT_-_Washed_T-shirt.jpg" alt="Washed T-shirt" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mega-panel" data-panel="produk" id="mega-produk" aria-label="Produk">
+      <div class="mega-inner">
+        <ul class="mega-columns">
+          <li>
+            <a class="mega-heading" href="#">Promo</a>
+            <ul>
+              <li><a href="#">Pasti Gratis Ongkir</a></li>
+              <li><a href="#">First Checkout, get 30k</a></li>
+              <li><a href="#">Always Purchase 250k, get Disc20k</a></li>
+              <li><a href="#">Always Purchase 150k, get Disc10k</a></li>
+            </ul>
+          </li>
+          <li>
+            <a class="mega-heading" href="../collections/index.html">Kategori</a>
+            <ul>
+              <li><a href="../collections/all-product.html">Semua Produk</a></li>
+              <li><a href="../collections/all-t-shirt.html">Kaos</a></li>
+              <li><a href="../collections/all-shirt.html">Kemeja</a></li>
+              <li><a href="../collections/flight-jacket.html">Jaket</a></li>
+              <li><a href="../collections/category-pants-chino-pants.html">Celana</a></li>
+              <li><a href="../collections/accessories.html">Aksesoris</a></li>
+              <li><a href="../collections/perfume.html">Parfum</a></li>
+            </ul>
+          </li>
+        </ul>
+        <div class="mega-gallery">
+          <a class="g-wide g-tall" href="#"><img src="../assets/img/BKT_-_Chino_Pants.jpg" alt="Chino Pants" loading="lazy"></a>
+          <a class="g-narrow g-tall" href="#"><img src="../assets/img/BKT_-_T-shirt.jpg" alt="T-Shirt" loading="lazy"></a>
+          <a class="g-narrow g-short" href="#"><img src="../assets/img/BKT_-_Accessories.jpg" alt="Accessories" loading="lazy"></a>
+          <a class="g-wide g-short" href="#"><img src="../assets/img/BKT_-_Short_Shirt.jpg" alt="Short Shirt" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</header>
+
+<div class="page-dim" id="pageDim"></div>
+
+<main id="main" class="article-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a>
+    <span class="sep">/</span>
+    <a href="../blogs/index.html">Blogs</a>
+    <span class="sep">/</span>
+    <span>Dari Indonesia untuk Dunia: Perjalanan Erigo, Brand Lokal Indonesia Membanggakan Negeri</span>
+  </nav>
+
+  <article class="article">
+    <header class="article-head">
+      <span class="article-date">14 Juni 2025</span>
+      <h1 class="article-title">Dari Indonesia untuk Dunia: Perjalanan Erigo, Brand Lokal Indonesia Membanggakan Negeri</h1>
+    </header>
+
+    <div class="article-body rte">
+<p>Erigo merupakan <em>clothing line</em> yang sudah ada sejak tahun 2013. Pada mulanya, <span style="color: rgb(18, 236, 207);"><a href="https://erigostore.co.id/search?q=brand+lokal+indonesia" style="color: rgb(18, 236, 207);"><em>brand </em>lokal Indonesia</a></span> ini dikenal dengan nama Selected and CO. Akan tetapi, akhirnya berganti nama di bulan Juni 2013 menjadi Erigo.</p>
+
+<p>Pergantian nama menjadi Erigo ini dikarenakan nama <em>brand </em>sebelumnya telah dimiliki pebisnis lain. Sang pemilik Erigo, Muhammad Sadad mengakui jika dalam menjalankan bisnis <em>fashion </em>ini bukan perkara mudah.</p>
+
+<p>Awalnya <em>brand </em>ini mengusung <em>fashion </em>bertema batik dan ikat-ikat. Akan tetapi konsep tersebut diubah menjadi <em>casual outfit</em>. Beberapa produk yang dijual adalah sweater Erigo, jaket Erigo dan yang terlaris adalah <span style="color: rgb(18, 236, 207);"><a href="https://erigostore.co.id/collections/all-t-shirt" style="color: rgb(18, 236, 207);">T-shirt</a></span> Erigo.</p>
+
+<p>Adanya perubahan nama ini juga tak terlepas dari perkembangan dunia <em>fashion </em>yang kian hari semakin pesat. Apabila tidak mengikuti permintaan pasar, maka bisa mengalami stagnasi yang membuat omset menjadi minim. Terlebih lagi persaingan pasar semakin kuat.</p>
+
+
+<h2>
+<strong>Perjalanan Sukses Erigo, </strong><strong><em>Brand </em></strong><strong>Lokal Indonesia yang Mendunia</strong>
+</h2>
+
+<p><em>Brand </em>Erigo yang telah hadir sejak tahun 2013 telah mendorong semangat anak muda supaya dapat meningkatkan kreativitas dalam berbusana. Sebelum sukses hingga memiliki pasaran yang luas, <em>brand </em>yang ini seringkali mengalami kesulitan. Namun berkat usaha dan kegigihan yang konsisten, <em>brand </em>tersebut dapat mengepakkan sayapnya hingga kancah internasional.</p>
+
+<p>Kisah sukses dari Muhammad Sadad sebagai pendiri Erigo dapat dikatakan mirip dengan Bill Gates dan Mark Zuckerberg. Sadad memutuskan untuk berhenti kuliah dan fokus membangun bisnis <em>fashion </em>yang telah ia pimpin sejak sekolah menengah. Hal lain yang membuatnya berhenti kuliah karena pada waktu itu ia memiliki tanggungan utang semakin menumpuk.</p>
+
+<p>Sadad mengalami pasang surut pada saat mengembangkan bisnis. Keinginannya untuk mendapatkan keuntungan sangat besar, namun yang didapat ternyata rugi. Padahal uang yang sudah dikeluarkan tidak sedikit untuk mendongkrak pemasaran produk.</p>
+
+<p>Berkat kegigihan dan keuletannya, Sadad akhirnya bisa memperluas pasaran hingga di kancah internasional. Internasionalisasi <em>brand </em>lokal Indonesia di pasar global telah menjunjung tinggi sekaligus membuktikan akan kualitas produk Indonesia. Dalam perkembangannya, <span style="color: rgb(18, 236, 207);"><a href="https://shopee.co.id/erigostore" style="color: rgb(18, 236, 207);">produk <em>brand </em>lokal Indonesia</a></span> hingga saat ini tidak akan lagi dipandang sebelah mata oleh masyarakat.</p>
+
+<p>Kesuksesan Erigo menunjukkan bahwa sangat penting melakukan optimalisasi usaha lokal untuk menembus pasar global. Hal ini juga mendorong pelaksanaan ekspor industri kreatif di Indonesia. Apalagi saat ini banyak usaha kreatif di bidang <em>fashion </em>yang telah mendapatkan perhatian internasional.</p>
+
+<p>Dilansir dari OPUS 2020, nilai ekspor produk <em>fashion </em>dari Indonesia berdasarkan data tahun 2017 telah mencapai 11,969,4 juta dolar Amerika Serikat atau 9,80%. Ini menunjukkan bahwa <em>brand </em>lokal Indonesia mempunyai peluang besar dan turut serta meningkatkan laju perekonomian di Indonesia. Maka dari itu, optimalisasi <em>brand </em>lokal penting untuk mendorong internasionalisasi usaha.</p>
+
+<p>Pemerintah memiliki peranan penting dan andil dalam mendorong kreativitas dan tahapan internasionalisasi. Seperti dalam rangka pelaksanaan kegiatan ekspor ke luar negeri.</p>
+
+
+<h2>
+<strong>Pameran </strong><strong><em>Fashion </em></strong><strong>di Malaysia</strong>
+</h2>
+
+<p>Ketika mengikuti pameran <em>fashion </em>di Malaysia, Muhammad Sadad mengeluarkan uang hingga Rp 25.000.000. Uang tersebut untuk biaya operasional. Namun sayangnya dari hasil pameran yang diperoleh hanya Rp 5.000.000.</p>
+
+<p>Pameran berikutnya adalah di Makassar dan Surabaya. Nasib yang sama dialami, Sadad harus menelan kerugian tanpa dapat menikmati keuntungan apapun di awal pameran.</p>
+
+<p>Meskipun demikian, Sadad tidak mudah menyerah. Berkat keuletan dan kegigihannya, ia mendapatkan hasil yang fantastis. Sebab, tahun 2015 ia bersama Erigo berhasil memperoleh omzet hingga Rp 22.000.000.</p>
+
+<p>Kesuksesan membangun Erigo ini tidak terlepas dari dukungan orang tua. Sadad tak hanya mendapat dukungan moral, namun juga modal dan material. Bahkan orang tuanya rela menjual ruko untuk modal bisnis yang tengah Sadad jalankan.</p>
+
+<p><em>Brand </em>Erigo hingga saat ini menjadi pilihan banyak anak muda yang menginginkan tampilan modis dan <em>stylish</em>. Tak hanya T-shirt dan celana, namun produk Erigo sangat bervariasi. Mulai sweater, jaket, <span style="color: rgb(18, 236, 207);"><a href="https://erigostore.co.id/search?q=polo" style="color: rgb(18, 236, 207);">kaos polo</a></span>, topi dan tas yang laris di pasaran.</p>
+
+<p>Kemudian di pertengahan 2013, Sadad melakukan berbagai upaya untuk memperluas jangkauan pasar. Ia meluncurkan <em>online webstore</em> dan memberanikan diri untuk ikut berpartisipasi di berbagai acara <em>offlline</em>, salah satu diantaranya adalah JakCloth.</p>
+
+<p>Sadat turut andil dan terjun langsung untuk setiap strategi penjualan Erigo. Ia bahkan pernah tidur di mushola mal hingga membersihkan badan di pom bensin saat mengikuti JakCloth. Ini ia lakukan untuk meminimalisir pengeluaran.</p>
+
+
+<h2>
+<strong>Mengembangkan Bisnis Menggunakan </strong><strong><em>Platform E-commerce </em></strong>
+</h2>
+
+<p>Dalam mengikuti perkembangan zaman, Erigo mengembangkan bisnisnya menggunakan platform <em>e-commerce</em> sebagai kanal penjualan. Hingga pada tahun 2017, <em>brand </em>lokal Indonesia ini bergabung dengan Shopee.</p>
+
+<p>Setelah bergabung dengan Shopee, penjualan Erigo secara signifikan mengalami peningkatan. Bahkan tahun 2020 berhasil mencatat peningkatan penjualan 10 kali lipat daripada tahun sebelumnya.</p>
+
+<p>Selain itu, Erigo tak hanya berjaya di dalam negeri, sebab permintaan dari luar negeri juga mengalami kenaikan. Lebih lanjut lagi, tahun 2020 Erigo mulai bergabung dengan program ekspor Shopee. Untuk produk-produk Erigo sudah bisa dibeli di negara seperti Singapura, Malaysia, Thailand dan Filipina. Hingga saat ini sudah ada 7 toko Erigo yang mengikuti program ekspor, termasuk <em>authorized store </em>Erigo.</p>
+
+
+<p><span class="media-plx"><img src="../assets/img/blog/dari-indonesia-untuk-dunia-perjalanan-erigo-brand-lokal-indonesia-membanggakan-negeri-1.jpg" loading="lazy" alt=""></span></p>
+<h2><strong>Erigo Berhasil Tampil di New York Fashion Week</strong></h2>
+
+<p><em>Brand </em>Erigo tahun 2021 berhasil memamerkan produknya di NYFW atau New York Fashion Week, tepatnya di wilayah SoHo. Hal tersebut juga terulang di tahun 2023, Erigo berhasil mengawali pergelaran <em>fashion </em>di NYFW yang bertajuk The Show untuk koleksi <em>Spring/Summer </em>2023 pada bulan September. Lalu iklan dari ERIGO ditampilkan di Time Square yang menjadi pusat komersial terbesar di Amerika Serikat.</p>
+
+<p>Muhammad Sadad selaku CEO dan Founder Erigo mengatakan bahwa pencapaian ini mampu menaikkan nama <em>brand</em>. Bahkan juga untuk industri fashion di tanah air.</p>
+
+<p>Erigo di atas panggung menampilkan 60 koleksi pakaian. Berbagai koleksi tersebut terinspirasi dari metamorfosis kepompong. Koleksinya menampilkan hingga 3 bagian atau tahap yang menjadi cerminan sebuah kehidupan.</p>
+
+<p>Koleksi tersebut bermotif geometris, abstrak, kupu-kupu dan bunga. Setiap koleksi <em>fashion </em>menghadirkan detail dengan teknik jahit tangan, bordir dan juga painting. Untuk membuat busana siap pakai, membutuhkan waktu cukup lama. Sehingga tak perlu merugikan dari segi kualitas, bahkan memperkenalkannya di kancah internasional.</p>
+
+<p>Menariknya lagi, kantor pusat perusahaan tekstil Erigo juga didatangi Menteri Perdagangan Zulhas atau Zulkifli Hasan. Dalam kunjungannya, Zulhas menjanjikan Erigo bisa memperoleh tambahan investor.</p>
+
+<p>Ungkapan janji tersebut dinyatakan ketika keduanya bercakap-cakap terkait berdirinya Erigo. Founder sekaligus CEO Erigo, Sadad menceritakan bahwa investor pertama yang ia dapatkan adalah Deddy Corbuzier. Deddy diketahui berinvestasi untuk Erigo sebesar 10 miliar. Selama kurang lebih 10 tahun berdiri, Erigo baru memiliki satu investor tersebut, yakni Deddy Corbuzier.</p>
+
+<p>Upaya Zulhas menjanjikan mencarikan investor untuk Erigo dikarenakan <em>brand </em>tersebut telah membuktikan dapat berkembang ditengah pandemi Covid-19. Di samping itu, pengusaha dalam negeri penting untuk mendapat dukungan. Jika tidak demikian, maka bisa saja di Indonesia ini dibanjiri oleh produk impor atau produk bekas.</p>
+
+
+<h2><strong>Keunggulan Produk Erigo</strong></h2>
+
+<p>Erigo mempunyai beberapa keunggulan yang membuat <em>brand </em>ini populer dan banyak peminatnya, terutama kalangan anak muda.</p>
+
+<h3><strong>1. Desain dan Kualitas Produk</strong></h3>
+
+<p>Erigo terkenal dengan desain yang <em>stylish </em>dan mengikuti tren. Mulai dari jaket, kaos, <span style="color: rgb(18, 236, 207);"><a href="https://erigostore.co.id/products/erigo-denim-pants-bilkes-black" style="color: rgb(18, 236, 207);">celana jeans</a></span>, kemeja, topi, tas dan produk lainnya. Produk yang dihasilkan mempunyai gaya kekinian sesuai dengan tren <em>fashion </em>terbaru.</p>
+
+<p>Kualitas produk pun selalu terjaga dengan baik. Sehingga para konsumen mendapatkan kepuasan ekstra.</p>
+
+<h3><strong>2. Fokus untuk Kalangan Anak Muda</strong></h3>
+
+<p>Secara khusus Erigo mengarah untuk anak muda, yang menerapkan segmen pasar dinamis. Selain itu, produk yang dihasilkan sesuai dengan tren-tren terbaru. Erigo berhasil menyampaikan gaya yang relevan dengan kebutuhan dan gaya hidup anak muda masa kini.</p>
+
+<h3><strong>3. Ekspansi Pasar</strong></h3>
+
+<p>Produk Erigo dirancang dengan desain dan model fleksibel, bisa untuk laki-laki maupun perempuan. Dengan begitu, <em>brand </em>ini dapat menjangkau pasar yang lebih luas. Tentu saja hal ini membuka peluang bagi Erigo untuk menarik banyak perhatian konsumen dari berbagai referensi <em>fashion </em>dan latar belakang berbeda.</p>
+
+<h3><strong>4. Harga yang Terjangkau</strong></h3>
+
+<p>Hal yang tidak kalah menarik dari Erigo adalah harga yang terjangkau. Meskipun menawarkan kualitas dan desain menarik, namun masalah harga dapat diakses berbagai kalangan konsumen.</p>
+
+<h3><strong>5. Dukungan dari Komunitas</strong></h3>
+
+<p><span style="color: rgb(18, 236, 207);"><a href="https://www.lazada.co.id/shop/erigo-store/" style="color: rgb(18, 236, 207);"><em>Brand </em>lokal Indonesia Erigo</a></span> telah berhasil membangun komunitas penggemar yang setia. Bahkan Mendapat dukungan dari selebriti dan <em>influencer</em>. Ini dapat membantu mendukung marketing produk dengan efektif dan menyebarkan pesan merek lebih luas.</p>
+
+<h3><strong>6. Ketahanan dalam Menghadapi Rintangan</strong></h3>
+
+<p>Bisnis Erigo berjalan tidak selalu mulus, namun tetap menunjukkan keteguhan hati dan ketahanan terbaik. Sehingga di saat menghadapi kesulitan tetap fokus dan bangkit untuk mengejar visi bisnis. Hal tersebut yang mendorong kesuksesan Erigo hingga menembus pasar internasional.</p>
+
+
+<p><iframe title="YouTube video player" src="https://www.youtube.com/embed/m2CiRipnQS8?si=KaQ95Jf0mancHfe7" height="315" width="560"></iframe></p>
+<h2><strong>Produk-Produk Erigo</strong></h2>
+
+<p>Erigo menjadi <em>brand </em>yang menyediakan berbagai produk <em>fashion </em>dengan lengkap. Mulai T-shirt, kemeja, jaket, celana dan masih banyak lagi.</p>
+
+<h3><strong>1. T-shirt</strong></h3>
+
+<p>T-shirt atau kaos Erigo di dunia <em>fashion </em>dan <em>style </em>telah menjadi andalan. Sebab, <em>item fashion</em> yang satu ini mempunyai banyak keunggulan.</p>
+
+<p>Pertama, bahannya halus dan lembut dengan desain yang keren. Selain itu, T-shirt ini mudah untuk di <em>mix and match</em> untuk berbagai gaya. Dengan T-shirt Erigo dapat menciptakan tampilan semi-formal maupun kasual. T-shirt ini dapat dipadukan dengan berbagai jenis pakaian seperti celana panjang, celana pendek hingga rok.</p>
+
+<p><em>Brand </em>lokal Indonesia ini juga menghadirkan T-shirt yang cocok untuk berbagai kalangan dan kegiatan. Bahkan Harganya sangat terjangkau tanpa mengurangi kualitas.</p>
+
+<h3><strong>2. Kemeja</strong></h3>
+
+<p>Kemeja Erigo tak lekang oleh waktu, terutama <span style="color: rgb(18, 236, 207);"><a href="https://erigostore.co.id/collections/category-shirt-short-shirt" style="color: rgb(18, 236, 207);">kemeja pria lengan pendek</a></span>. <em>Fashion </em>yang satu ini dibuat untuk dikenakan dari masa ke masa. Sempurna untuk gaya kasual yang <em>effortless</em>, sehingga penampilan nyaman, <em>stylish </em>dan lebih percaya diri.</p>
+
+<p>Bahan yang digunakan berkualitas dengan pilihan warna lengkap. Tersedia dalam berbagai ukuran yang dapat disesuaikan berdasarkan selera atau kebutuhan.</p>
+
+<h2><strong>3. Celana</strong></h2>
+
+<p>Erigo menawarkan celana yang nyaman digunakan dan tetap bebas bergerak saat beraktivitas. Salah satunya adalah <span style="color: rgb(18, 236, 207);"><a href="https://erigostore.co.id/collections/category-pants-chino-pants" style="color: rgb(18, 236, 207);">celana chino</a></span> dengan bahan <em>stretch </em>dan <em>cutting-</em>an <em>slim fit</em>. Celana ini cocok dipadukan dengan kemeja maupun T-shirt. Dengan celana ini pengguna dapat mewujudkan tampilan formal atau kasual, tinggal memilih celana panjang atau pendek.</p>
+
+<p>Bahan <em>cotton twill</em> memberikan kemudahan dalam perawatan. Tersedia berbagai <em>size </em>dengan saku di bagian pinggang samping dan belakang.</p>
+
+<h3><strong>4. Jaket</strong></h3>
+
+<p>Erigo menyediakan berbagai model jaket yang menjadi pelengkap <em>outfit </em>lebih <em>stylish</em>. Selain itu, jaket ini memberikan kenyamanan ketika dipakai sehari-hari.</p>
+
+<h3><strong>5. Hoodie</strong></h3>
+
+<p>Erigo hoodie merupakan salah satu<em> item fashion </em>yang fleksibel untuk digunakan kemanapun. Baik laki-laki maupun perempuan dapat menggunakannya untuk tampilan semakin gaya. Desainnya trendi dengan bahan berkualitas.</p>
+
+<p>Bahan <span style="color: rgb(18, 236, 207);"><a href="https://erigostore.co.id/search?q=hoodie" style="color: rgb(18, 236, 207);">jaket hoodie</a></span> Erigo nyaman dan ringan dengan pilihan warna favorit sebagai pendamping semua kasual <em>outfit</em>. Jika memilih hoodie Erigo, maka sesuaikan selera berdasarkan warna, ukuran dan desain logo.</p>
+
+<p>Agar terlihat modis dan <em>fashionable</em>, maka pilih ukuran yang pas dengan ukuran tubuh. Apabila menghendaki ukuran besar atau gaya <em>oversized look</em>, siasati <em>style </em>ini dengan baik supaya tubuh tak terlihat tenggelam.</p>
+
+<h3><strong>6. Aksesoris</strong></h3>
+
+<p>Produk aksesoris dari Erigo beragam, mulai tas, topi hingga parfum. Tas Erigo daypack cocok untuk digunakan sehari-hari karena memakai bahan berkualitas, sehingga lebih kuat dan awet. Ukurannya yang cukup besar dapat digunakan untuk membawa barang harian seperti buku, laptop dan yang lainnya. Cocok pula digunakan untuk sekolah, <em>travelling</em>, jalan-jalan, <em>hangout </em>bersama teman maupun acara santai lainnya.</p>
+
+<p>Selain daypack tersedia tote bag yang dilengkapi tali panjang bisa dilepas pasang. Pengguna dapat menyesuaikan <em>style </em>lebih nyaman dan santai ketika dikenakan. Tas ini bisa untuk membawa berbagai kebutuhan karena mempunyai ruang khusus untuk laptop. Terdapat pula kompartemen lain yang bisa memuat dompet, botol minum, buku, HP dan barang kecil lainnya seperti headset dan kunci.</p>
+
+<p>Kemudian terdapat topi sebagai pelengkap gaya kasual dengan desain simpel dan menarik. Topi Erigo mempunyai <em>strap </em>yang bisa disesuaikan dengan ukuran kepala. Aksesoris ini sangat cocok digunakan ketika cuaca sedang panas untuk melindungi diri dari terik matahari.</p>
+
+
+<p><span class="media-plx"><img src="../assets/img/blog/dari-indonesia-untuk-dunia-perjalanan-erigo-brand-lokal-indonesia-membanggakan-negeri-2.jpg" loading="lazy" alt=""></span></p>
+<h2><strong>Kunci Kesuksesan Erigo</strong></h2>
+
+<p>Muhammad Sadad memegang beberapa kunci kesuksesan dalam membangun bisnisnya, diantaranya adalah sebagai berikut:</p>
+
+<h3><strong>1. Inspirasi, Konsistensi dan Keberuntungan</strong></h3>
+
+<p>Untuk dapat menjalankan bisnis membutuhkan inspirasi. Salah satu inspirasi yang membuatnya sukses adalah sang istri yang tengah hamil. Berjualan produk apapun harus jadi dan sukses. Sehingga adanya inspirasi penting sebagai semangat untuk menjalankan bisnis.</p>
+
+<p>Kemudian konsistensi dalam menjalankan bisnis dengan membuat konten bagus dimanapun. Pada saat Erigo berdiri, sosial media belum memakai algoritma. Sehingga Sadad dapat membuat konten sebanyak-banyaknya dan hal tersebut membuat Erigo semakin terkenal.</p>
+
+<p>Momentum tersebut Sadad manfaatkan dengan tetap konsisten untuk mempromosikan produk. Bisa melalui media sosial, pameran hingga iklan ke artis-artis ternama. Jika rajin menekuninya, maka hoki atau keberuntungan pasti akan menyusul.</p>
+
+<h3><strong>2. Inovasi dan Kolaborasi</strong></h3>
+
+<p>Kunci sukses Erigo berikutnya adalah <a href="https://id.wikipedia.org/wiki/Inovasi"><span style="color: rgb(18, 236, 207);">inovasi</span> </a>dan kolaborasi. Erigo terkenal dengan desain unik dan sering berkolaborasi dengan berbagai pihak, seperti para artis dan <em>brand </em>lain. Sehingga dapat menciptakan produk <em>fresh </em>dan relevan dengan tren saat ini.</p>
+
+<h3><strong>3. Komitmen Terhadap Keberlanjutan</strong></h3>
+
+<p>Komitmen Erigo terhadap keberlanjutan dengan berupaya selalu menggunakan bahan ramah lingkungan. Selain itu, proses produksi sejalan dengan tuntutan pasar. Bahkan semakin sadar akan isu lingkungan.</p>
+
+<h3><strong>4. Penerapan Teknologi dalam Produksi</strong></h3>
+
+<p>Dalam produksi <em>fashion</em>, Erigo mengadopsi teknologi terbaru. Penggunakan teknologi ini untuk mempercepat proses produksi dan meningkatkan kualitas produk yang dihasilkan.</p>
+
+<p>Komitmen dan kerja keras dari Sadad, berhasil memposisikan Erigo sebagai salah satu merek <em>fashion </em>di Indonesia yang mendunia. Erigo menunjukkan bahwa <span style="color: rgb(18, 236, 207);"><a href="https://www.tokopedia.com/erigo" style="color: rgb(18, 236, 207);"><em>brand </em>lokal</a></span> Indonesia bisa bersaing di pasar internasional dengan desain dan kualitas tidak kalah dari <em>brand </em>internasional.</p>
+
+
+<h2><strong>Strategi Pemasaran Erigo</strong></h2>
+
+<p>Kesuksesan Erigo ini tidak terlepas dari adanya strategi pemasaran yang inovatif dan cerdas. Erigo memanfaatkan berbagai media sosial, memahami target pasar dengan baik, bekerja sama dengan <em>influencer</em>. Selain itu, didukung dengan produk berkualitas seperti <span style="color: rgb(18, 236, 207);"><a href="https://erigostore.co.id/collections/category-shirt-work-shirt" style="color: rgb(18, 236, 207);">kemeja kerja</a></span> Erigo dan <em>brand </em>kuat yang dicintai banyak konsumen. Untuk memperluas jangkauan dan memudahkan para konsumen dalam berbelanja, Erigo mengembangkan beragam strategi pemasaran.</p>
+
+<h3><strong>1. Sering Mengikuti Bazar</strong></h3>
+
+<p>Salah satu strategi aktif Erigo adalah sering mengikuti bazar dan acara <em>fashion</em>. <em>Brand </em>lokal Indonesia ini dari awal mula berdiri sudah berani memutuskan untuk mengambil peluang ikut dalam pagelaran <em>fashion </em>besar.</p>
+
+<p>Dengan menghadiri acara <em>fashion </em>dan berbagai bazar, Erigo berusaha meningkatkan merek dan memperluas jangkauan pasar. Sadad berpartisipasi aktif dalam acara-acara tersebut agar Erigo mempunyai kesempatan untuk berinteraksi dan memperkenalkan produk secara langsung dengan calon konsumen. Strategi seperti ini akan membantu Erigo meningkatkan kesadaran merek, membangun hubungan personal dengan calon konsumen dan memperluas pangsa pasar.</p>
+
+<p>Sadad juga memiliki komitmen dan dedikasi luar biasa terkait pengembangan produk Erigo. Dengan andil dan terjun langsung dalam pengembangan produk, Sadad mampu memahami kebutuhan dan preferensi konsumen dengan lebih baik. Interaksi langsung ini memudahkan untuk mengambil <em>feed back</em> dari calon konsumen. Selain itu, bisa menjadi acuan dalam penyesuaian produk dan strategi marketing Erigo.</p>
+
+<p>Keterlibatan langsung dan semangat menjadi pilar utama untuk menghadapi berbagai tantangan. Erigo berhasil membangun citra merek profesional dan kuat melalui acara <em>fashion </em>dan bazar. Bahkan dalam waktu relatif singkat berhasil menarik perhatian pecinta <em>fashion </em>di tanah air. <em>Brand </em>lokal Indonesia ini semakin meraih kesuksesan dengan menunjukkan keseriusan dan inovasi dalam berbisnis.</p>
+
+<h3><strong>2. Konsep Produk Menarik</strong></h3>
+
+<p>Erigo terus menghadirkan inovasi, setelah berhasil dengan tema <em>travelling </em>berlanjut meluncurkan produk bertema <em>country series.</em> Para pecinta <em>fashion </em>akan mendapatkan pengalaman autentik ketika menggunakan produk tersebut.</p>
+
+<p>Dalam pemasarannya, Erigo melakukan pemotretan langsung di berbagai negara dengan menggunakan model lokal dari negara tersebut. Sehingga dapat memberikan kesan dan nuansa lebih mendalam untuk setiap produk.</p>
+
+<p>Tidak hanya memberikan sentuhan autentik, namun dengan melibatkan model lokal dalam pemotretan tersebut dapat mencerminkan penghormatan dan apresiasi terhadap kekayaan budaya dari negara tersebut. Hal itu juga berhasil menciptakan daya tarik kuat untuk para konsumen. Terlebih lagi bagi mereka yang mempunyai kecintaan dan koneksi emosional dengan negara yang menjadi tema.</p>
+
+<p>Strategi seperti ini memberi nilai tambah signifikan untuk <em>brand</em>. Tak hanya mendapatkan produk berkualitas, namun konsumen dapat merasakan sensasi dan cerita di balik koleksi-koleksi <em>fashion </em>yang unik. Dengan pendekatan seperti ini, Erigo dapat menciptakan eksklusivitas untuk produk dan membedakan diri dari pesaing.</p>
+
+<h3>
+<strong>3. Pemasaran di Media Sosial dan </strong><strong><em>Website</em></strong>
+</h3>
+
+<p>Berbagai strategi pemasaran dilakukan Erigo, termasuk melalui platform media sosial seperti Instagram. Akun Instagram Erigo seiring berjalannya waktu telah memiliki <em>followers </em>hingga jutaan. Selain berfokus pada jumlah <em>followers</em>, Erigo juga menyajikan konten berkualitas dan menarik.</p>
+
+<p>Konten yang disajikan konsisten, relevan menghibur dan inspiratif. Hal tersebut menciptakan kedekatan antara konsumen dengan <em>brand</em>, sehingga banyak kalangan muda yang menyukainya.</p>
+
+<p>Dengan menggunakan <em>platform </em>populer, Erigo lebih mempunyai jangkauan global di berbagai belahan dunia. Hal ini juga berpengaruh pada reputasi dan popularitas Erigo sebagai <em>brand </em>lokal Indonesia yang mendunia.</p>
+
+<p>Website Erigo juga menjadi langkah strategis untuk memberikan informasi yang mudah diakses. <em>Website </em>menjadi wadah untuk berinteraksi secara virtual dengan para calon konsumen dan menyajikan berbagai produk terbaru. Tata letak yang rapi memudahkan pengunjung menemukan informasi dengan rinci dan memberi gambaran komprehensif terkait produk Erigo.</p>
+
+<h3>
+<strong>4. Bekerjasama dengan </strong><strong><em>Influencer</em></strong>
+</h3>
+
+<p>Kerjasama dengan para <em>influencer </em>ternama menjadi langkah sukses untuk meningkatkan <span style="color: rgb(18, 236, 207);"><a href="https://id.wikipedia.org/wiki/Kesadaran_merek" style="color: rgb(18, 236, 207);">brand <em>awareness</em></a></span> dan memperluas pangsa pasar. Erigo berhasil mempengaruhi banyak orang dari para <em>influencer</em>, terutama untuk para penggemar dan <em>follower</em>.</p>
+
+<p>Ketika <em>influencer </em>ternama merekomendasikan produk Erigo, maka akan memberi pengaruh besar kepada <em>audiens</em>. Kerjasama dengan <em>influencer </em>memungkinan untuk menciptakan eksposur lebih luas dan di platform digital, bahkan dapat meningkatkan visibilitas merek.</p>
+
+<p>Setiap kali <em>influencer </em>mempublikasikan konten maka akan secara cepat menyebar di kalangan pengikut mereka. Hal ini memberikan efek domino yang menambah peluang besar untuk meningkatkan penjualan karena banyaknya orang melihat dan merasa tertarik.</p>
+
+<p><em>Influencer </em>ternama juga membantu mencapai pasar lebih luas hingga pasar internasional. Selain itu, kerjasama dengan <em>influencer </em>dapat membangun kredibilitas merek, menciptakan rasa kepercayaan dan loyalitas para <em>viewers</em>. <em>Influencer </em>dapat memberikan pengaruh positif yang membantu mempertahankan basis pelanggan setia di tengah persaingan industri <em>fashion </em>yang kompetitif.</p>
+
+
+<h2><strong>Manfaat yang Diperoleh Erigo dari Strategi Pemasarannya</strong></h2>
+
+<p>Dari ulasan strategi-strategi di atas, Erigo akan mendapatkan sejumlah manfaat signifikan. Mulai dari penjualan yang semakin meningkat dengan strategi marketing <em>offline </em>maupun <em>online</em>.</p>
+
+<p>Kemudian ekspansi pasar dapat meluas hingga kancah internasional. Bahkan dapat mengikuti pasar <em>fashion </em>di New York. Selain itu, dengan adanya strategi pemasaran yang beragam akan berdampak dalam meningkatkan <em>brand awareness </em>di kalangan konsumen. Erigo semakin banyak penggemarnya melalui konsep iklan yang menarik.</p>
+
+<p>Strategi pemasaran Erigo fokus dengan produk berkualitas tinggi dan bahan terbaik. Sehingga dapat membangun kepercayaan konsumen terhadap merek.</p>
+
+<p>Berkat kerja keras dan komitmen yang sungguh-sungguh dari Muhammad Sadad dan timnya, Erigo berhasil mengukir prestasi gemilang di industri mode. Erigo berhasil meraih popularitas merek yang terus meningkat dan menunjukkan kemampuannya menjadi <em>brand fashion </em>yang dapat bersaing di pasar global.</p>
+
+
+<p><span class="media-plx"><img src="../assets/img/blog/dari-indonesia-untuk-dunia-perjalanan-erigo-brand-lokal-indonesia-membanggakan-negeri-3.jpg" loading="lazy" alt=""></span></p>
+<h2>
+<strong>Tips Membuka Bisnis </strong><strong><em>Fashion</em></strong>
+</h2>
+
+<p>Membuka bisnis <em>fashion </em>tidak mudah, sama seperti bisnis pada umumnya. Selain mempertimbangkan <em>brand</em>, model dan kualitas, para pebisnis juga penting memperhatikan jumlah pesaing. Karena banyak yang sudah berkecimpung di dunia <em>fashion</em>, mengingat bisnis ini tidak ada matinya dan sangat menjanjikan.</p>
+
+<p>Maka dari itu, bagi yang tertarik untuk membuka bisnis <em>fashion</em>, perlu untuk menerapkan beberapa tips berikut ini agar perjalanan bisnis ke depannya lebih mudah.</p>
+
+<h3><strong>1. Mempersiapkan Modal</strong></h3>
+
+<p>Hal pertama yang penting untuk dilakukan sebelum memulai bisnis adalah mempersiapkan modal. Modal yang lebih besar tentu dapat membuka peluang bisnis lebih cepat berkembang. Terlebih jika pengelolaan modal dilakukan dengan tepat berdasarkan rencana keuangan perusahaan.</p>
+
+<p>Modal yang bisa didapatkan dengan berbagai cara, mulai dari modal sendiri maupun <em>crowdfunding</em> (bantuan dana dari investor). Agar pihak ketika tertarik untuk memberikan modal, persiapkan rencana keuangan dan proyek kinerja perusahaan dengan baik untuk kedepannya.</p>
+
+<h3><strong>2. Menentukan Target Pasar/Konsumen</strong></h3>
+
+<p>Langkah berikutnya adalah memikirkan konsumen atau target pasar seperti apa yang kemungkinan akan membeli produk. Adanya target pasar akan memudahkan dalam menciptakan produk, menentukan logo, memilih <em>brand </em>hingga mempromosikan barang. Untuk meningkatkan omzet penjualan, sesuaikan target pasar.</p>
+
+<p>Apabila target pasar adalah anak muda, maka produk, logo, <em>brand </em>dan teknik promosi harus <em>fresh </em>dan kekinian layaknya jiwa muda. Jika tidak demikian, dikhawatirkan akan terkesan kurang menarik atau terkesan tua. Akibatnya, omzet penjualan tidak dapat naik dan lebih parahnya menjadi berkurang.</p>
+
+<h3><strong>3. Memilih Nama Brand</strong></h3>
+
+<p>Pemilihan nama brand dapat disesuaikan dengan target pasar. Sebaiknya menggunakan nama <em>brand </em>yang kekinian dan mudah diingat jika target pasar adalah anak muda. Sedangkan untuk target pasar kaum borjuis, maka bisa menggunakan nama <em>brand </em>yang terdengar <em>classy</em>.</p>
+
+<p>Carilah referensi nama <em>brand </em>di internet dan pilih yang menarik. Kemudian kombinasikan beberapa nama <em>brand </em>untuk menciptakan nama baru yang unik dan menarik. Hal yang tidak kalah penting untuk dihindari adalah menggunakan nama <em>brand </em>yang biasa saja, ini supaya terkesan tidak pasaran. Karena dalam industri <em>fashion</em>, merek dapat menjadi identitas produk itu sendiri.</p>
+
+<h3><strong>4. Pilih Desain Menarik</strong></h3>
+
+<p>Jika dalam berbisnis <em>fashion </em>ingin memproduksi sendiri, maka tentukan desain menarik supaya banyak peminatnya. Sebagai sumber ide desain, manfaatkan portofolio, internet dan karya yang ada di sekeliling.</p>
+
+<p>Daripada menjadi supplier, mendesain sendiri memang sedikit lebih rumit. Karena harus berhadapan dengan perhitungan yang rumit pula. Oleh karena itu, sebelum memulai bisnis perlu banyak belajar, sehingga dapat menghindari hal-hal yang tak diinginkan.</p>
+
+<h3><strong>5. Mencari Supplier untuk Bahan Baku</strong></h3>
+
+<p>Kualitas dari pakaian ditentukan oleh bahan baku yang digunakan pada saat produksi. Sebaiknya memilih bahan terbaik untuk hasil produksi dengan kualitas terjamin. Maka, cari supplier bahan baku yang menyediakan berbagai kain sesuai dengan keinginan.</p>
+
+<p>Agar mendapat prioritas pada saat membeli bahan baku, maka jalin relasi baik dengan supplier. Tak hanya satu, carilah beberapa supplier untuk memasok bahan baku. Karena jika supplier tidak mempunyai bahan yang dicari, maka dapat mencarinya ke supplier yang lain.</p>
+
+<h3><strong>6. Harga yang Bersaing</strong></h3>
+
+<p>Langkah berikutnya adalah menentukan harga produk. Untuk harga beli produk satuan dan per lusin tentu berbeda. Sehingga sejak awal harus menghitung dengan benar agar tidak salah harga ketika menjualnya kepada pembeli. Namun jika ingin memberikan diskon untuk pembelian dalam jumlah tertentu bisa menjadi cara terbaik untuk mendongkrak penjualan.</p>
+
+<p>Harga menjadi salah satu hal yang krusial dalam berbisnis. Usahakan harga per produk sesuai kualitas yang ditawarkan. Dengan demikian pembeli tidak akan merasa kemahalan atau dirugikan. Karena banyak penjual yang lain, jadi harus menetapkan harga yang kompetitif.</p>
+
+<h3><strong>7. Buat Promosi</strong></h3>
+
+<p>Tips selanjutnya ketika membuka usaha <em>fashion </em>adalah membuat promosi. Promosi ini menjadi daya tarik yang mampu untuk meningkatkan daya beli konsumen. Untuk jenis promosi bisa berupa <em>cashback</em>, diskon atau potongan harga dan pemberian <em>voucher </em>belanja.</p>
+
+<p>Selain itu, promosi juga dapat memanfaatkan sosial media agar lebih dikenal masyarakat luas. Misalnya seperti Facebook, Instagram, TikTok atau blog pribadi. Jika biaya promosi mencukupi, maka dapat bekerja sama dengan <em>micro influencer</em> untuk promosi produk. Sebaiknya alokasikan dana khusus untuk promosi supaya tidak mengganggu budget aktivitas bisnis yang lain.</p>
+
+
+<h2><strong>Kegagalan yang Membuahkan Keberhasilan</strong></h2>
+
+<p>Seperti pendiri Erigo, Muhammad Sadad yang sudah gagal berulang kali, akan tetapi tidak pernah berhenti untuk mencoba dan berusaha. Kemudian terus memperbaiki kualitas dari <em>brand fashion</em> yang ia miliki. </p>
+
+<p>Demikian pula saat memulai bisnis, kegagalan yang perlahan-lahan akan menuntun menuju kesuksesan. Dengan catatan harus introspeksi, terus berjuang dan mempunyai harapan bahwa <em>brand </em>lokal Indonesia dapat sukses di kemudian hari, bahkan hingga kancah internasional.</p>
+
+
+<h2><strong>Ekspresikan Dirimu dengan Erigo</strong></h2>
+
+<p>Erigo hadir sebagai destinasi utama untuk mengeksplorasi gaya berpakaian yang <em>effortless</em> dan <em>stylish</em>. Menawarkan koleksi lengkap dari ujung kepala hingga kaki, setiap produk dirancang untuk menemani berbagai aktivitasmu, kapanpun dan dimanapun.</p>
+
+<p>Sebagai merek <em>fashion</em> lokal yang telah dikenal luas, Erigo terus berinovasi menghadirkan pakaian berkualitas dengan desain <em>trendy</em> dan kenyamanan maksimal. Kemudahan berbelanja menjadi prioritas, baik melalui <em>website</em> erigo.co.id maupun berbagai <em>platform</em> <em>online</em> lainnya. Jangkauan pengiriman yang luas memastikan produk Erigo dapat dinikmati di seluruh Indonesia.</p>
+
+<p>Koleksi Erigo menampilkan desain yang <em>versatile</em>, mudah dipadupadankan untuk menciptakan berbagai tampilan sesuai dengan kepribadian dan momenmu. Temukan pilihan <em>outfit</em> terbaik untuk <span style="color: rgb(18, 236, 207);"><a href="https://erigostore.co.id/search?q=casual+outfit" style="color: rgb(18, 236, 207);"><em>casual outfit</em></a></span> sehari-hari, mulai dari <em>t-shirt</em>, kemeja, <em>hoodie</em>, jaket, celana, hingga berbagai aksesoris pelengkap.</p>
+
+<p>Muhammad Sadad, pendiri Erigo, membangun merek ini dengan visi untuk menyediakan <em>fashion</em> berkualitas bagi semua kalangan. Dengan kerja keras dan inovasi, Erigo telah tumbuh menjadi salah satu merek kebanggaan Indonesia. Terinspirasi dari perjalanan Erigo sendiri dan perkembangan dunia digital, Erigo terus beradaptasi untuk memberikan pengalaman berbelanja <em>online</em> yang aman dan menyenangkan.</p>
+
+<p>Jangan lewatkan berbagai penawaran menarik dan promo eksklusif di erigo.co.id. Tingkatkan gaya berpakaianmu dan ekspresikan dirimu bersama Erigo!</p>
+
+
+<h2><strong>Kesimpulan</strong></h2>
+<p>Salah satu <em>brand </em>lokal Indonesia yang telah menunjukkan kreativitasnya, terutama di bidang <em>fashion </em>dan berhasil menembus pasar internasional adalah Erigo. Erigo berhasil melangkahkan kakinya jauh hingga ke pasar luar negeri dan memperkenalkan produk dalam pasar perekonomian global. <em>Brand </em>yang satu ini menjadi pilihan masyarakat yang ingin tampil <em>trendy </em>dan lebih percaya diri di berbagai kesempatan melalui penampilannya.</p>
+
+<p><strong>ERIGO STORE</strong></p>
+<p><strong>Toko offline </strong></p>
+<p><strong>Erigo Store Bekasi</strong><strong><br></strong>Ruko Grand Galaxy City, Jl. Boulevard Raya timur RGB No.96, RT.001/RW.002, Jaka Setia, Bekasi Selatan, Bekasi, West Java 17148</p>
+<p><br><strong>Erigo Store Pamulang</strong><strong><br></strong>Jl. Pamulang Permai No.14 Blok SH21, West Pamulang, Pamulang, South Tangerang City, Banten 15417</p>
+<p><br><strong>Erigo Store Banjarbaru</strong></p>
+<p>Jl. A. Yani No.km 35, Loktabat Sel., Kec. Banjarbaru Selatan, Kota Banjar Baru, Kalimantan Selatan 70721</p>
+<p>Telephone / WhatsApp : 0811-9757-222</p>
+<p>Email: partnership@erigostore.co.id</p>
+<p>Website :<a href="https://erigostore.co.id/"> https://erigostore.co.id/</a></p>
+<p>Facebook : <a href="http://facebook.com/erigostoreapparel/">facebook.com/erigostoreapparel/</a></p>
+<p>Instagram : <a href="http://instagram.com/erigostore/">instagram.com/erigostore/</a></p>
+<p>Youtube : <a href="http://youtube.com/c/ErigoOfficial">youtube.com/c/ErigoOfficial</a></p>
+<p>Tiktok : <a href="http://tiktok.com/@erigo.store">tiktok.com/@erigo.store</a></p>
+
+
+<h2><strong>FAQ</strong></h2>
+
+<h3><strong>Dari Indonesia untuk dunia: Perjalanan Erigo, brand lokal membanggakan negeri seperti apa?</strong></h3>
+
+<p>Pendiri Erigo adalah Muhammad Sadad tahun 2013. Bermula dari usaha kecil dengan produksi kaos dan hoodie yang penjualannya secara <em>online</em>. Hingga dapat ekspansi produk dan penetrasi pasar hingga kancah internasional. Erigo terus berinovasi dan berkomitmen terhadap keberlanjutan.</p>
+
+<h3><strong>Siapa saja target pasar Erigo?</strong></h3>
+
+<p>Target pasar Erigo yakni mencakup segmen usia muda yang mencari produk <em>fashion trendy</em> akan tetapi harganya terjangkau. Sehingga Erigo memahami kebutuhan dan keinginan dari target pasar dengan baik. Hal ini tercermin dari kampanye marketing yang dijalankan. Untuk memahami perilaku konsumen dan untuk menyesuaikan strategi pemasaran, Erigo menggunakan data analitik. Alhasil, Erigo dapat menghadirkan produk sesuai dengan selera dan kebutuhan pasar yang mampu meningkatkan loyalitas pelanggan.</p>
+
+<h3>
+<strong>Apa saja tips membuka bisnis </strong><strong><em>fashion </em></strong><strong>supaya perjalanan bisnis mudah dan sukses kedepannya?</strong>
+</h3>
+
+<ol>
+<li>Mempersiapkan modal</li>
+<li>Menentukan target pasar atau konsumen</li>
+<li>Memilih nama <em>brand </em>yang tepat</li>
+<li>Pilih desain menarik</li>
+<li>Mencari supplier untuk bahan baku</li>
+<li>Harga yang bersaing</li>
+<li>Buat promosi</li>
+</ol>
+
+<h3><strong>Apa saja prestasi dan penghargaan yang pernah Erigo capai?</strong></h3>
+
+<ul>
+<li>Berhasil tampil di NYFW atau New York Fashion Week Spring/Summer 2022</li>
+<li>Koleksi Erigo X dipamerkan di NYFW 2023 dan menampilkan 60 <em>look</em>
+</li>
+<li>Mendapatkan pengakuan dari Muri atau Museum Rekor Dunia Indonesia untuk kategori Penjualan T-shirt terbanyak dalam satu jam melalui Media <em>Online</em>.</li>
+</ul>
+
+<p><span style="color: rgb(128, 128, 128);"><em><span style="color: rgb(64, 64, 64);">By</span> <span style="text-decoration: underline;"><a href="https://www.arfadia.com/">Arfadia</a></span> – <a href="https://www.nusabali.com/berita/173058/jasa-seo-terbaik-5-perusahaan-digital-marketing-unggulan-untuk-bisnis-anda"><span style="text-decoration: underline;">Digital Marketing Agency</span></a> <span style="color: rgb(64, 64, 64);">committed</span> <span style="color: rgb(64, 64, 64);">to innovation and measurable results.</span></em></span></p>
+    </div>
+  </article>
+
+  <section class="article-related">
+    <h2 class="article-related-title">Artikel Lainnya</h2>
+    <div class="blog-grid">
+      <article class="blog-item">
+        <a class="blog-item-img" href="../blogs/revolusi-fashion-tanah-air-keunggulan-brand-lokal-erigo-yang-bikin-bangga.html" aria-label="Revolusi Fashion Tanah Air: Keunggulan Brand Lokal Erigo yang Bikin Bangga">
+          <img src="../assets/img/blog/revolusi-fashion-tanah-air-keunggulan-brand-lokal-erigo-yang-bikin-bangga-1.jpg" alt="Revolusi Fashion Tanah Air: Keunggulan Brand Lokal Erigo yang Bikin Bangga" loading="lazy">
+        </a>
+        <div class="blog-item-body">
+          <span class="blog-item-date">14 Juni 2025</span>
+          <a class="blog-item-title" href="../blogs/revolusi-fashion-tanah-air-keunggulan-brand-lokal-erigo-yang-bikin-bangga.html">Revolusi Fashion Tanah Air: Keunggulan Brand Lokal Erigo yang Bikin Bangga</a>
+          <p class="blog-item-excerpt">Saat ini, ada banyak brand lokal Indonesia berkualitas yang menawarkan berbagai item fashion terbaik. Salah satunya adalah Erigo. Berdiri sejak tahun 2013, Erigo dikenal…</p>
+          <a class="blog-item-more" href="../blogs/revolusi-fashion-tanah-air-keunggulan-brand-lokal-erigo-yang-bikin-bangga.html">Baca selengkapnya</a>
+        </div>
+      </article>
+      <article class="blog-item">
+        <a class="blog-item-img" href="../blogs/kenyamanan-tiada-tara-casual-outfit-dengan-4-lapis-material-premium.html" aria-label="Kenyamanan Tiada Tara: Casual Outfit dengan 4 Lapis Material Premium">
+          <img src="../assets/img/blog/kenyamanan-tiada-tara-casual-outfit-dengan-4-lapis-material-premium-1.jpg" alt="Kenyamanan Tiada Tara: Casual Outfit dengan 4 Lapis Material Premium" loading="lazy">
+        </a>
+        <div class="blog-item-body">
+          <span class="blog-item-date">21 April 2025</span>
+          <a class="blog-item-title" href="../blogs/kenyamanan-tiada-tara-casual-outfit-dengan-4-lapis-material-premium.html">Kenyamanan Tiada Tara: Casual Outfit dengan 4 Lapis Material Premium</a>
+          <p class="blog-item-excerpt">Bergaya dengan outfit casual kini tak hanya sebatas pilihan untuk tampil santai, namun juga menjadi cara kita untuk menunjukkan kepribadian dan selera fashion yang…</p>
+          <a class="blog-item-more" href="../blogs/kenyamanan-tiada-tara-casual-outfit-dengan-4-lapis-material-premium.html">Baca selengkapnya</a>
+        </div>
+      </article>
+      <article class="blog-item">
+        <a class="blog-item-img" href="../blogs/mengapa-casual-outfit-kami-best-seller-7-alasan-yang-bikin-customer-loyal.html" aria-label="Mengapa Casual Outfit Kami Best Seller? 7 Alasan yang Bikin Customer Loyal">
+          <img src="../assets/img/blog/mengapa-casual-outfit-kami-best-seller-7-alasan-yang-bikin-customer-loyal-1.jpg" alt="Mengapa Casual Outfit Kami Best Seller? 7 Alasan yang Bikin Customer Loyal" loading="lazy">
+        </a>
+        <div class="blog-item-body">
+          <span class="blog-item-date">20 April 2025</span>
+          <a class="blog-item-title" href="../blogs/mengapa-casual-outfit-kami-best-seller-7-alasan-yang-bikin-customer-loyal.html">Mengapa Casual Outfit Kami Best Seller? 7 Alasan yang Bikin Customer Loyal</a>
+          <p class="blog-item-excerpt">Item fashion casual outfit dari Erigo jadi produk yang best seller . Tidak jarang, ada beberapa customer membeli berulang. Terdapat faktor yang membuat kondisi tersebut…</p>
+          <a class="blog-item-more" href="../blogs/mengapa-casual-outfit-kami-best-seller-7-alasan-yang-bikin-customer-loyal.html">Baca selengkapnya</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h2>ERIGO</h2>
+        <ul>
+          <li><a href="../pages/our-store.html">Lokasi Toko</a></li>
+          <li><a href="../pages/about.html">Tentang Kami</a></li>
+          <li><a href="../pages/contact-us.html">Hubungi Kami</a></li>
+          <li><a href="../pages/corporate-order-by-erigo.html">Corporate Order by Erigo</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>BANTUAN</h2>
+        <ul>
+          <li><a href="../pages/faq.html">FAQ</a></li>
+          <li><a href="../pages/payment-information.html">Pembayaran</a></li>
+          <li><a href="../pages/exchanges-returns.html">Penukaran &amp; Pengembalian</a></li>
+          <li><a href="../pages/privacy-policy.html">Kebijakan Privasi</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>CUSTOMER</h2>
+        <ul>
+          <li><a href="#">Voucher</a></li>
+          <li><a href="../pages/track-order.html">Lacak Pesanan</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>PRODUK</h2>
+        <ul>
+          <li><a href="../collections/all-product.html">Sale</a></li>
+          <li><a href="../collections/index.html">Koleksi Baru</a></li>
+          <li><a href="../collections/all-t-shirt.html">Kaos</a></li>
+          <li><a href="../collections/all-shirt.html">Kemeja</a></li>
+          <li><a href="../collections/category-pants-chino-pants.html">Celana</a></li>
+          <li><a href="../collections/accessories.html">Aksesoris</a></li>
+        </ul>
+      </div>
+      <div class="footer-brand">
+        <img class="footer-logo" src="../assets/img/Erigo_White_Logo_3.png" alt="ERIGO">
+        <h3>Follow kami</h3>
+        <ul class="footer-social">
+          <li><a href="https://www.facebook.com/erigostoreapparel/" aria-label="Facebook"><svg viewBox="0 0 20 20"><path fill="currentColor" d="M18 10.049C18 5.603 14.419 2 10 2c-4.419 0-8 3.603-8 8.049C2 14.067 4.925 17.396 8.75 18v-5.624H6.719v-2.328h2.03V8.275c0-2.017 1.195-3.132 3.023-3.132.874 0 1.79.158 1.79.158v1.98h-1.009c-.994 0-1.303.621-1.303 1.258v1.51h2.219l-.355 2.326H11.25V18c3.825-.604 6.75-3.933 6.75-7.951Z"/></svg></a></li>
+          <li><a href="https://www.instagram.com/erigostore/" aria-label="Instagram"><svg viewBox="0 0 20 20"><path fill="currentColor" fill-rule="evenodd" d="M13.23 3.492c-.84-.037-1.096-.046-3.23-.046-2.144 0-2.39.01-3.238.055-.776.027-1.195.164-1.487.273a2.43 2.43 0 0 0-.912.593 2.486 2.486 0 0 0-.602.922c-.11.282-.238.702-.274 1.486-.046.84-.046 1.095-.046 3.23 0 2.134.01 2.39.046 3.229.004.51.097 1.016.274 1.495.145.365.319.639.602.913.282.282.538.456.92.602.474.176.974.268 1.479.273.848.046 1.103.046 3.238.046 2.134 0 2.39-.01 3.23-.046.784-.036 1.203-.164 1.486-.273.374-.146.648-.329.921-.602.283-.283.447-.548.602-.922.177-.476.27-.979.274-1.486.037-.84.046-1.095.046-3.23 0-2.134-.01-2.39-.055-3.229-.027-.784-.164-1.204-.274-1.495a2.43 2.43 0 0 0-.593-.913 2.604 2.604 0 0 0-.92-.602c-.284-.11-.703-.237-1.488-.273ZM6.697 2.05c.857-.036 1.131-.045 3.302-.045 1.1-.014 2.202.001 3.302.045.664.014 1.321.14 1.943.374a3.968 3.968 0 0 1 1.414.922c.41.397.728.88.93 1.414.23.622.354 1.279.365 1.942C18 7.56 18 7.824 18 10.005c0 2.17-.01 2.444-.046 3.292-.036.858-.173 1.442-.374 1.943-.2.53-.474.976-.92 1.423a3.896 3.896 0 0 1-1.415.922c-.51.191-1.095.337-1.943.374-.857.036-1.122.045-3.302.045-2.171 0-2.445-.009-3.302-.055-.849-.027-1.432-.164-1.943-.364a4.152 4.152 0 0 1-1.414-.922 4.128 4.128 0 0 1-.93-1.423c-.183-.51-.329-1.085-.365-1.943C2.009 12.45 2 12.167 2 10.004c0-2.161 0-2.435.055-3.302.027-.848.164-1.432.365-1.942a4.44 4.44 0 0 1 .92-1.414 4.18 4.18 0 0 1 1.415-.93c.51-.183 1.094-.33 1.943-.366Zm.427 4.806a4.105 4.105 0 1 1 5.805 5.805 4.105 4.105 0 0 1-5.805-5.805Zm1.882 5.371a2.668 2.668 0 1 0 2.042-4.93 2.668 2.668 0 0 0-2.042 4.93Zm5.922-5.942a.958.958 0 1 1-1.355-1.355.958.958 0 0 1 1.355 1.355Z" clip-rule="evenodd"/></svg></a></li>
+          <li><a href="https://www.youtube.com/c/ErigoOfficial" aria-label="YouTube"><svg viewBox="0 0 20 20"><path fill="currentColor" d="M18.16 5.87c.34 1.309.34 4.08.34 4.08s0 2.771-.34 4.08a2.125 2.125 0 0 1-1.53 1.53c-1.309.34-6.63.34-6.63.34s-5.321 0-6.63-.34a2.125 2.125 0 0 1-1.53-1.53c-.34-1.309-.34-4.08-.34-4.08s0-2.771.34-4.08a2.173 2.173 0 0 1 1.53-1.53C4.679 4 10 4 10 4s5.321 0 6.63.34a2.173 2.173 0 0 1 1.53 1.53ZM8.3 12.5l4.42-2.55L8.3 7.4v5.1Z"/></svg></a></li>
+          <li><a href="https://www.tiktok.com/@erigo.store" aria-label="TikTok"><svg viewBox="0 0 20 20"><path fill="currentColor" d="M10.511 1.705h2.74s-.157 3.51 3.795 3.768v2.711s-2.114.129-3.796-1.158l.028 5.606A5.073 5.073 0 1 1 8.213 7.56h.708v2.785a2.298 2.298 0 1 0 1.618 2.205L10.51 1.705Z"/></svg></a></li>
+        </ul>
+
+        <h3>Hubungi kami</h3>
+        <div class="footer-info">
+          <p><a href="https://wa.me/+628119757222">0811-9757-222</a></p>
+          <p><a href="mailto:partnership@erigostore.co.id">partnership@erigostore.co.id</a></p>
+          <p class="rule">________________________________</p>
+          <p><strong>Layanan Pengaduan Konsumen</strong></p>
+          <p>Direktorat Jenderal Perlindungan Konsumen dan Tertib Niaga,<br>Kementerian Perdagangan Republik Indonesia,<br>0853-1111-1010 (WhatsApp)</p>
+        </div>
+
+        <h3>Toko offline kami</h3>
+        <div class="footer-info stores">
+          <p><a href="https://maps.app.goo.gl/oiieTPFB1vv8qpqB6" target="_blank" rel="noopener"><strong>Erigo Store Bekasi</strong><br>Ruko Grand Galaxy City, Jl. Boulevard Raya timur RGB No.96, RT.001/RW.002, Jaka Setia, Bekasi Selatan, Bekasi, West Java 17148</a></p>
+          <p><a href="https://maps.app.goo.gl/E716sAiEZYTogU3c8" target="_blank" rel="noopener"><strong>Erigo Store Pamulang</strong><br>Jl. Pamulang Permai No.14 Blok SH21, West Pamulang, Pamulang, South Tangerang City, Banten 15417</a></p>
+          <p><a href="https://maps.app.goo.gl/3sX68tX5XkKLQmP48" target="_blank" rel="noopener"><strong>Erigo Store Banjarbaru</strong><br>Jl. A. Yani No.km 35, Loktabat Sel., Kec. Banjarbaru Selatan, Kota Banjar Baru, Kalimantan Selatan 70721</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Hak Cipta &copy; ERIGO Semua hak dilindungi undang-undang.</span>
+      <span>ERIGO &copy; 2026</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Search -->
+<div class="search-overlay" id="searchOverlay"></div>
+<aside class="search-panel" id="searchPanel" aria-hidden="true" aria-label="Search">
+  <form class="search-head" id="searchForm">
+    <input type="search" id="searchInput" placeholder="Search" aria-label="Search">
+    <button type="submit" aria-label="Cari"><svg viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M16.4697 16.4697C16.7626 16.1768 17.2374 16.1768 17.5303 16.4697L21.5303 20.4697C21.8232 20.7626 21.8232 21.2374 21.5303 21.5303C21.2374 21.8232 20.7626 21.8232 20.4697 21.5303L16.4697 17.5303C16.1768 17.2374 16.1768 16.7626 16.4697 16.4697Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M11 3.75C6.99594 3.75 3.75 6.99594 3.75 11C3.75 15.0041 6.99594 18.25 11 18.25C13.0057 18.25 14.82 17.4365 16.1333 16.1197C17.4421 14.8074 18.25 12.9988 18.25 11C18.25 6.99594 15.0041 3.75 11 3.75ZM2.25 11C2.25 6.16751 6.16751 2.25 11 2.25C15.8325 2.25 19.75 6.16751 19.75 11C19.75 13.4118 18.7732 15.597 17.1954 17.179C15.6121 18.7664 13.4202 19.75 11 19.75C6.16751 19.75 2.25 15.8325 2.25 11Z" fill="currentColor"/></svg></button>
+    <button type="button" class="search-close" id="searchClose" aria-label="Tutup"><svg viewBox="0 0 18 17"><path d="M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z" fill="currentColor"/></svg></button>
+  </form>
+  <div class="search-body">
+    <h3>Kata kunci populer</h3>
+    <ul class="popular-list">
+      <li><a href="../search.html?q=Parfum">Parfum <svg viewBox="0 0 6 9"><path d="M.646.146a.5.5 0 01.708 0l4 4a.5.5 0 010 .708l-4 4a.5.5 0 01-.708-.708L4.293 4.5.646.854a.5.5 0 010-.708z" fill="currentColor"/></svg></a></li>
+      <li><a href="../search.html?q=MPL">MPL <svg viewBox="0 0 6 9"><path d="M.646.146a.5.5 0 01.708 0l4 4a.5.5 0 010 .708l-4 4a.5.5 0 01-.708-.708L4.293 4.5.646.854a.5.5 0 010-.708z" fill="currentColor"/></svg></a></li>
+      <li><a href="../search.html?q=Chino">Chino <svg viewBox="0 0 6 9"><path d="M.646.146a.5.5 0 01.708 0l4 4a.5.5 0 010 .708l-4 4a.5.5 0 01-.708-.708L4.293 4.5.646.854a.5.5 0 010-.708z" fill="currentColor"/></svg></a></li>
+    </ul>
+    <h4>Banyak dicari</h4>
+    <div class="search-products" id="searchProducts"></div>
+  </div>
+</aside>
+
+<!-- Mobile drawer -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<aside class="drawer" id="mobileDrawer" aria-hidden="true" aria-label="Menu">
+  <div class="drawer-head">
+    <a href="#" class="brand"><img src="../assets/img/Erigo_Black.png" alt="ERIGO"></a>
+    <button class="icon-btn" id="drawerClose" aria-label="Tutup menu"><svg viewBox="0 0 18 17"><path d="M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z" fill="currentColor"/></svg></button>
+  </div>
+  <nav class="drawer-nav">
+    <details>
+      <summary>Koleksi Baru <span>+</span></summary>
+      <ul>
+        <li><a href="#">MLBB M6 World Championship</a></li>
+        <li><a href="#">MOVEASE</a></li>
+        <li><a href="#">MPL id</a></li>
+        <li><a href="#">MS Glow</a></li>
+        <li><a href="#">JKT48</a></li>
+      </ul>
+    </details>
+    <details>
+      <summary>Produk <span>+</span></summary>
+      <ul>
+        <li><a href="../collections/all-product.html">Semua Produk</a></li>
+        <li><a href="../collections/all-t-shirt.html">Kaos</a></li>
+        <li><a href="../collections/all-shirt.html">Kemeja</a></li>
+        <li><a href="../collections/flight-jacket.html">Jaket</a></li>
+        <li><a href="../collections/category-pants-chino-pants.html">Celana</a></li>
+        <li><a href="../collections/accessories.html">Aksesoris</a></li>
+        <li><a href="../collections/perfume.html">Parfum</a></li>
+      </ul>
+    </details>
+    <a href="../blogs/index.html" class="drawer-link">Blogs</a>
+    <a href="../pages/our-store.html" class="drawer-link">Lokasi Toko</a>
+  </nav>
+  <div class="drawer-foot">
+    <a href="#" class="drawer-login"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 12.75C8.54822 12.75 5.75 15.5482 5.75 19V20C5.75 20.4142 5.41421 20.75 5 20.75C4.58579 20.75 4.25 20.4142 4.25 20V19C4.25 14.7198 7.71979 11.25 12 11.25C16.2802 11.25 19.75 14.7198 19.75 19V20C19.75 20.4142 19.4142 20.75 19 20.75C18.5858 20.75 18.25 20.4142 18.25 20V19C18.25 15.5482 15.4518 12.75 12 12.75Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M12 4.75C10.2051 4.75 8.75 6.20507 8.75 8C8.75 9.79493 10.2051 11.25 12 11.25C13.7949 11.25 15.25 9.79493 15.25 8C15.25 6.20507 13.7949 4.75 12 4.75ZM7.25 8C7.25 5.37665 9.37665 3.25 12 3.25C14.6234 3.25 16.75 5.37665 16.75 8C16.75 10.6234 14.6234 12.75 12 12.75C9.37665 12.75 7.25 10.6234 7.25 8Z" fill="currentColor"/></svg>Log in</a>
+  </div>
+</aside>
+
+<!-- Cart drawer -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-panel" id="cartPanel" aria-hidden="true" aria-label="Cart">
+  <div class="cart-head">
+    <h2>Cart</h2>
+    <button class="icon-btn" id="cartClose" aria-label="Tutup cart"><svg viewBox="0 0 18 17"><path d="M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z" fill="currentColor"/></svg></button>
+  </div>
+  <div class="cart-body" id="cartBody">
+    <div class="cart-empty" id="cartEmpty">
+      <p>Your cart is empty</p>
+      <button class="btn-navy" id="continueShopping">Continue shopping</button>
+    </div>
+    <ul class="cart-items" id="cartItems" hidden></ul>
+  </div>
+  <div class="cart-foot" id="cartFoot" hidden>
+    <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">Rp 0</strong></div>
+    <a class="btn-navy cart-checkout" href="../cart.html">Lihat Keranjang</a>
+  </div>
+</aside>
+
+<!-- Newsletter popup -->
+<div class="popup-overlay" id="popupOverlay" aria-hidden="true">
+  <div class="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+    <button class="popup-close" id="popupClose" aria-label="Tutup"><svg viewBox="0 0 18 17"><path d="M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z" fill="currentColor"/></svg></button>
+    <h2 id="popupTitle">Bersiap untuk dapatkan informasi produk terbaru, penawaran harga terbaik, event dan kolaborasi!</h2>
+    <form class="newsletter-form popup-form" novalidate>
+      <label for="popupEmail">Email<span>*</span></label>
+      <input id="popupEmail" type="email" placeholder="Enter your email" required>
+      <label class="check-row">
+        <input type="checkbox" class="marketing-check">
+        <span>Saya bersedia menerima email newsletter Erigo dan telah membaca Kebijakan Privasi</span>
+      </label>
+      <button type="submit" class="newsletter-submit" disabled>Kirim</button>
+      <p class="form-success" hidden>Terima kasih! Kamu sudah terdaftar.</p>
+    </form>
+  </div>
+</div>
+
+<!-- Chat -->
+<button class="chat-pill" id="chatPill" aria-label="Chat">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4h16a2 2 0 012 2v9a2 2 0 01-2 2H9l-5 4v-4a2 2 0 01-2-2V6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+  <span>Chat</span>
+</button>
+<div class="chat-panel" id="chatPanel" aria-hidden="true">
+  <div class="chat-head"><strong>ERIGO Care</strong><button id="chatClose" aria-label="Tutup chat">&times;</button></div>
+  <div class="chat-body"><p>Halo! Ada yang bisa kami bantu?</p></div>
+  <div class="chat-input"><input type="text" placeholder="Tulis pesan..." aria-label="Tulis pesan"><button type="button">Kirim</button></div>
+</div>
+
+
+
+<script>window.ERIGO_BASE = '../';</script>
+<script src="../assets/cart.js"></script>
+<script src="../assets/parallax.js"></script>
+<script src="../assets/app.js"></script>
+<script src="../assets/collection.js"></script>
+
+</body>
+</html>

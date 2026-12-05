@@ -1,0 +1,72 @@
+﻿header
+  90x15 @120,27  https://erigostore.co.id/cdn/shop/files/Erigo_Black.png  [ERIGO]
+  292x292 @708,332  https://erigostore.co.id/cdn/shop/files/T-SHIRT-OVERSIZE-ANTELOPE-BLACK-100.jpg  [Erigo T-Shirt Oversize Antelope Black Unisex]
+  292x292 @1016,332  https://erigostore.co.id/cdn/shop/files/2B1NqcBy-CHINO-PANTS-SIRIUS-BLACK-100.jpg  [Erigo Chino Pants Sirius Black Unisex]
+  292x292 @1324,332  https://erigostore.co.id/cdn/shop/files/SHORT-SHIRT-JAZLYN-BLACK-100.jpg  [Erigo Short Shirt Rayon Jazlyn Black Unisex]
+  292x292 @1632,332  https://erigostore.co.id/cdn/shop/files/1ZApO4Cs-PAUL-LIGHT-GREY-100.jpg  [Erigo Chino Pants Light Grey Unisex]
+  292x292 @1940,332  https://erigostore.co.id/cdn/shop/files/mnMoBBDL-CHINO-PANTS-JACOB-DARK-GREY-100.jpg  [Erigo Chino Pants Dark Grey Unisex]
+  292x292 @2248,332  https://erigostore.co.id/cdn/shop/files/id-11134201-7rasb-m5dzvdwf96ww66.jpg  [Erigo Short Shirt Pocket Danvin Teracotta - Kemeja]
+
+slideshow_mNtQtV
+  1200x420 @-2280,69  https://erigostore.co.id/cdn/shop/files/Desktop_Cargo.jpg  []
+  1200x420 @-1080,69  https://erigostore.co.id/cdn/shop/files/Desktop_Parka.jpg  []
+  1200x420 @120,69  https://erigostore.co.id/cdn/shop/files/Desktop_Chino_Pants_Flexi_Fit.jpg  []
+  1200x420 @1320,69  https://erigostore.co.id/cdn/shop/files/Desktop_Chino_Short_Flexi_Fit.jpg  []
+  1200x420 @2520,69  https://erigostore.co.id/cdn/shop/files/Desktop_Jogger_Pants_Flexi_Fit.jpg  []
+  1200x420 @3720,69  https://erigostore.co.id/cdn/shop/files/Desktop_-_Oxford.jpg  []
+  1200x420 @4920,69  https://erigostore.co.id/cdn/shop/files/Desktop_-_Tshirt_Contrast.jpg  []
+  1200x420 @6120,69  https://erigostore.co.id/cdn/shop/files/Desktop_Relax_Chino_Pants_rev.jpg  []
+  1200x420 @7320,69  https://erigostore.co.id/cdn/shop/files/Desktop_Short_Shirt_Pocket_1.jpg  []
+  1200x420 @8520,69  https://erigostore.co.id/cdn/shop/files/Desktop_Movease_6dda4062-cc3d-4d26-89d8-f4de78a8a2ba.jpg  []
+
+exp_collage_banner_GgbaaN
+  393x393 @120,499  https://erigostore.co.id/cdn/shop/files/Banner_Kelebihan_Beli_Di_Web_copy_dec41fd6-71c6-4775-97ef-5422b0bf18db.jpg  []
+  393x393 @523,499  https://erigostore.co.id/cdn/shop/files/New_Arrival_-_Oxford.jpg  []
+  393x393 @927,499  https://erigostore.co.id/cdn/shop/files/PickUp_in_Store_rev_2.jpg  []
+
+exp_social_media_Hz9rEy
+
+
+rich_text_pepyHt
+
+
+our_product_range_kFbrCy
+  40x40 @496,1266  https://erigostore.co.id/cdn/shop/files/Group_35.png  []
+  40x40 @650,1266  https://erigostore.co.id/cdn/shop/files/Pants_b0711958-49cb-49da-a5d1-32eb8e2ffda7.png  []
+  40x40 @819,1266  https://erigostore.co.id/cdn/shop/files/a-cap.png  []
+
+featured_collection_RzxJcM
+  284x355 @15,1420  https://erigostore.co.id/cdn/shop/files/COVER_CHINO-PANTS-SIRIUS-BLACK.jpg  [Erigo Chino Pants Sirius Black Unisex (Copy)]
+  284x355 @15,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7r98t-lu4f2p0b2uvj75.jpg  []
+  284x355 @323,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rask-m5dzva3mtd3s9f.jpg  [Erigo Short Shirt Pocket Daeio Olive - Kemeja Leng]
+  284x355 @323,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rasb-m5dzvaku470i8f.jpg  []
+  284x355 @632,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rasb-m5dzvdwf96ww66.jpg  [Erigo Short Shirt Pocket Danvin Teracotta - Kemeja]
+  284x355 @632,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rasf-m5dzve78tcpkbf.jpg  []
+  284x355 @940,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rase-m5dzvdqlhod941.jpg  [Erigo Short Shirt Pocket Dalwyn Brown - Kemeja Len]
+  284x355 @940,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rasa-m5dzve6yv4ko7a.jpg  []
+  284x355 @1248,1420  https://erigostore.co.id/cdn/shop/files/COVER_RELAX-CHINO-PANTS-EGAN-KHAKY-05.jpg  [Erigo Relax Chino Pants Egan Khaky - Celana Panjan]
+  284x355 @1248,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rasd-m5axeqi9ouso2d.jpg  []
+  284x355 @1556,1420  https://erigostore.co.id/cdn/shop/files/COVER_RELAX-CHINO-PANTS-ELVIN-MOCCA-11.jpg  [Erigo Relax Chino Pants Elvin Mocca - Celana Panja]
+  284x355 @1556,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rasd-m5axev64v7a5b7.jpg  []
+  284x355 @1865,1420  https://erigostore.co.id/cdn/shop/files/COVER_RELAX-CHINO-PANTS-ELDON-PEBBLE-09.jpg  [Erigo Relax Chino Pants Eldon Pebble - Celana Panj]
+  284x355 @1865,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rask-m5axev0v2yfn47.jpg  []
+  284x355 @2173,1420  https://erigostore.co.id/cdn/shop/files/COVER_RELAX-CHINO-PANTS-ERROL-BLACK-07.jpg  [Erigo Relax Chino Pants Errol Black - Celana Panja]
+  284x355 @2173,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rasb-m5axev290xfk4c.jpg  []
+  284x355 @2481,1420  https://erigostore.co.id/cdn/shop/files/COVER_RELAX-CHINO-PANTS-ERVEN-OLIVE-13.jpg  [Erigo Relax Chino Pants Erven Olive - Celana Panja]
+  284x355 @2481,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rasl-m5axev78uzh215.jpg  []
+  284x355 @2789,1420  https://erigostore.co.id/cdn/shop/files/COVER_RELAX-CHINO-PANTS-EVGENI-OYSTER-GREY-03.jpg  [Erigo Relax Chino Pants Evgeni Oyster Grey - Celan]
+  284x355 @2789,1420  https://erigostore.co.id/cdn/shop/files/id-11134201-7rasj-m5axezzjtgwjdb.jpg  []
+
+exp_blog_list_8ajK4y
+  238x390 @71,2096  https://erigostore.co.id/cdn/shop/articles/Erigo_x_MPL_5.png  [Kolaborasi Erigo x MPL Indonesia]
+  238x390 @605,2096  https://erigostore.co.id/cdn/shop/articles/Erigo_x_Evos_3.jpg  [Kolaborasi Erigo x EVOS esports]
+  238x390 @1140,2096  https://erigostore.co.id/cdn/shop/articles/Kolaborasi_Erigo_dan_ONIC_esports.jpg  [Kolaborasi Erigo dan ONIC esports]
+
+exp_multi_banner_CiHzfp
+
+
+newsletter_XAVTwj
+
+
+footer
+  124x21 @992,3665  https://erigostore.co.id/cdn/shop/files/Erigo_White_Logo_3.png  []

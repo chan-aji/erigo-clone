@@ -1,0 +1,48 @@
+﻿{
+    "produk":  {
+                   "links":  [
+
+                             ],
+                   "imgs":  [
+                                {
+                                    "src":  "//erigostore.co.id/cdn/shop/files/BKT_-_Chino_Pants.jpg",
+                                    "alt":  "Megamenu image 1"
+                                },
+                                {
+                                    "src":  "//erigostore.co.id/cdn/shop/files/BKT_-_T-shirt.jpg",
+                                    "alt":  "Megamenu image 2"
+                                },
+                                {
+                                    "src":  "//erigostore.co.id/cdn/shop/files/BKT_-_Accessories.jpg",
+                                    "alt":  "Megamenu image 3"
+                                },
+                                {
+                                    "src":  "//erigostore.co.id/cdn/shop/files/BKT_-_Short_Shirt.jpg",
+                                    "alt":  "Megamenu image 4"
+                                }
+                            ]
+               },
+    "koleksi":  {
+                    "links":  [
+
+                              ],
+                    "imgs":  [
+                                 {
+                                     "src":  "//erigostore.co.id/cdn/shop/files/BKT_-_JKT48_26cf46b2-43b2-4faa-b9f0-1b6e1bb9a415.jpg",
+                                     "alt":  "Megamenu image 1"
+                                 },
+                                 {
+                                     "src":  "//erigostore.co.id/cdn/shop/files/BKT_-_MS_Glow.jpg",
+                                     "alt":  "Megamenu image 2"
+                                 },
+                                 {
+                                     "src":  "//erigostore.co.id/cdn/shop/files/BKT_-_MPL_ddce5aff-6836-4afc-8684-9998292931cb.jpg",
+                                     "alt":  "Megamenu image 3"
+                                 },
+                                 {
+                                     "src":  "//erigostore.co.id/cdn/shop/files/BKT_-_Washed_T-shirt.jpg",
+                                     "alt":  "Megamenu image 4"
+                                 }
+                             ]
+                }
+}

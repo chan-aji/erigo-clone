@@ -1,0 +1,105 @@
+﻿{
+    "value":  [
+                  {
+                      "h":  "New Arrival - CARGO PANTS",
+                      "p":  "Bahan lentur, ditekuk atau diregangkan tetap nyaman, sejuk tanpa gerah saat aktivitas, dan ringan untuk bergerakmakin aktif",
+                      "cta":  "Belanja Sekarang!",
+                      "href":  "/collections/t-shirt-embro",
+                      "imgs":  [
+                                   "//erigostore.co.id/cdn/shop/files/Desktop_Cargo.jpg",
+                                   "//erigostore.co.id/cdn/shop/files/Mobile_Cargo.jpg"
+                               ]
+                  },
+                  {
+                      "h":  "New Arrival - PARKA JACKET",
+                      "p":  "Material kuat jadi andalan untuk setiap perjalanan, sejuk tanpa gerah saat aktivitas, dan ringan namun serbaguna",
+                      "cta":  "Belanja Sekarang!",
+                      "href":  "/collections/erigo-x-jkt48",
+                      "imgs":  [
+                                   "//erigostore.co.id/cdn/shop/files/Desktop_Parka.jpg",
+                                   "//erigostore.co.id/cdn/shop/files/Mobile_Cargo_Parka.jpg"
+                               ]
+                  },
+                  {
+                      "h":  "New arrival - Chino Pants",
+                      "p":  "Flexi Fit - Anti Kusut, flexible, cool",
+                      "cta":  "Lengkapi koleksimu",
+                      "href":  "/collections/coach-jacket-adventure",
+                      "imgs":  [
+                                   "//erigostore.co.id/cdn/shop/files/Desktop_Chino_Pants_Flexi_Fit.jpg",
+                                   "//erigostore.co.id/cdn/shop/files/Mobile_Chino_Pants_Flexi_Fit.jpg"
+                               ]
+                  },
+                  {
+                      "h":  "New Arrival - Chino Short",
+                      "p":  "Flexi Fit - Anti Kusut, flexible, cool",
+                      "cta":  "Harus punya!",
+                      "href":  "/collections/parka-jacket-adventure",
+                      "imgs":  [
+                                   "//erigostore.co.id/cdn/shop/files/Desktop_Chino_Short_Flexi_Fit.jpg",
+                                   "//erigostore.co.id/cdn/shop/files/Mobile_Chino_Short_Flexi_Fit.jpg"
+                               ]
+                  },
+                  {
+                      "h":  "New Arrival - JOGGER PANTS",
+                      "p":  "Flexi Fit - Anti Kusut, flexible, cool",
+                      "cta":  "Lengkapi Koleksimu!",
+                      "href":  null,
+                      "imgs":  [
+                                   "//erigostore.co.id/cdn/shop/files/Desktop_Jogger_Pants_Flexi_Fit.jpg",
+                                   "//erigostore.co.id/cdn/shop/files/Mobile_Jogger_Pants_Flexi_Fit.jpg"
+                               ]
+                  },
+                  {
+                      "h":  "Oxford Shirt",
+                      "p":  "New Arrival - Klasik, rapi, elegan, sekaligus nyaman",
+                      "cta":  "Belanja Sekarang",
+                      "href":  "/collections/t-shirt-adventure",
+                      "imgs":  [
+                                   "//erigostore.co.id/cdn/shop/files/Desktop_-_Oxford.jpg",
+                                   "//erigostore.co.id/cdn/shop/files/Mobile_-_Oxford_Shirt.jpg"
+                               ]
+                  },
+                  {
+                      "h":  "T-SHIRT CONTRAST",
+                      "p":  "Erigo T-shirt Contrast Stitch. Memiliki desain simple dengan aksen contrast stitch, T-shirt ini akan jadi pilihan utama untuk semua aktivitas kasual. Pas untuk semua vibes dan suasana.",
+                      "cta":  "Belanja Sekarang!",
+                      "href":  "/collections/t-shirt-contrast",
+                      "imgs":  [
+                                   "//erigostore.co.id/cdn/shop/files/Desktop_-_Tshirt_Contrast.jpg",
+                                   "//erigostore.co.id/cdn/shop/files/T-Shirt_Contrast_Mobile.jpg"
+                               ]
+                  },
+                  {
+                      "h":  "RELAX CHINO PANTS",
+                      "p":  "Erigo Chino Relax Pants akan jadi celana favorit semua orang!",
+                      "cta":  "Belanja Sekarang!",
+                      "href":  "/collections/relax-chino-pants",
+                      "imgs":  [
+                                   "//erigostore.co.id/cdn/shop/files/Desktop_Relax_Chino_Pants_rev.jpg",
+                                   "//erigostore.co.id/cdn/shop/files/Mobile_Relax_Chino_Pants_rev.jpg"
+                               ]
+                  },
+                  {
+                      "h":  "SHORT SHIRT POCKET",
+                      "p":  "Erigo Rayon adalah pilihan yang tepat. Cocok untuk aktivitas formal dan non-formal, didesain untuk menjadikan setiap momen terasa spesial.",
+                      "cta":  "Belanja Sekarang!",
+                      "href":  "/collections/short-shirt-pocket",
+                      "imgs":  [
+                                   "//erigostore.co.id/cdn/shop/files/Desktop_Short_Shirt_Pocket_1.jpg",
+                                   "//erigostore.co.id/cdn/shop/files/Mobile_Short_Shirt_Pocket_1.jpg"
+                               ]
+                  },
+                  {
+                      "h":  "ERIGO MOVEASE",
+                      "p":  "24/7 #BergerakBebas",
+                      "cta":  "Belanja Sekarang!",
+                      "href":  "/collections/raglan-movease",
+                      "imgs":  [
+                                   "//erigostore.co.id/cdn/shop/files/Desktop_Movease_6dda4062-cc3d-4d26-89d8-f4de78a8a2ba.jpg",
+                                   "//erigostore.co.id/cdn/shop/files/Banner_Movease_copy.jpg"
+                               ]
+                  }
+              ],
+    "Count":  10
+}

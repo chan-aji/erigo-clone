@@ -1,0 +1,8 @@
+node_modules/
+.freebuff/
+.cloud-attachments/
+.acl-recovery/
+shots/
+tmp-verify/
+server-status.txt
+*.log
